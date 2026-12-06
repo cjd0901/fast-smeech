@@ -1,0 +1,1454 @@
+/* Main Workspace Layout */
+.workspace {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 18px 22px 36px;
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  flex: 1;
+}
+
+.workspace.is-full-width {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Left Trait Filter Sidebar */
+.trait-sidebar {
+  position: sticky;
+  top: 124px;
+  max-height: calc(100vh - 144px);
+  display: flex;
+  flex-direction: column;
+  background: rgba(14, 19, 32, 0.85);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.sidebar-header {
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(20, 27, 44, 0.6);
+}
+
+.sidebar-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar-title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--gold-bright);
+  letter-spacing: 0.03em;
+}
+
+.btn-text-clear {
+  border: none;
+  background: rgba(248, 113, 113, 0.14);
+  color: #fca5a5;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn-text-clear:hover {
+  background: rgba(248, 113, 113, 0.26);
+}
+
+.match-mode-toggle {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 2px;
+  border-radius: 7px;
+  background: rgba(8, 11, 18, 0.65);
+  border: 1px solid var(--border-subtle);
+}
+
+.match-mode-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.match-mode-btn.is-active {
+  background: rgba(216, 178, 110, 0.22);
+  color: var(--gold-bright);
+}
+
+.sidebar-scroll {
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.trait-group-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 4px 6px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: default;
+}
+
+.trait-group-header.is-collapsible {
+  cursor: pointer;
+}
+
+.trait-group-header.is-collapsible:hover {
+  color: var(--text-primary);
+}
+
+.trait-group-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trait-group-count {
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  padding: 0 5px;
+  border-radius: 4px;
+  background: rgba(148, 163, 184, 0.14);
+  color: var(--text-muted);
+}
+
+.trait-group-active-dot {
+  font-size: 10.5px;
+  padding: 0 6px;
+  border-radius: 99px;
+  background: rgba(216, 178, 110, 0.2);
+  color: var(--gold-bright);
+}
+
+.collapse-chevron {
+  font-size: 11px;
+  color: var(--gold-main);
+}
+
+.trait-pill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trait-filter-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 9px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: rgba(20, 27, 44, 0.55);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.trait-filter-item:hover {
+  background: rgba(30, 41, 66, 0.85);
+  border-color: rgba(148, 163, 184, 0.22);
+}
+
+.trait-filter-item.is-active {
+  background: linear-gradient(
+    90deg,
+    rgba(216, 178, 110, 0.2),
+    rgba(216, 178, 110, 0.06)
+  );
+  border-color: rgba(216, 178, 110, 0.58);
+  box-shadow: 0 0 12px rgba(216, 178, 110, 0.14);
+}
+
+.trait-filter-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.trait-filter-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.trait-filter-tiers {
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.trait-filter-count {
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 6px;
+  background: rgba(8, 11, 18, 0.55);
+  color: var(--text-secondary);
+  display: grid;
+  place-items: center;
+}
+
+.trait-filter-item.is-active .trait-filter-count {
+  background: rgba(216, 178, 110, 0.24);
+  color: var(--gold-bright);
+}
+
+/* Hexagonal TFT Emblem */
+.hex-emblem {
+  width: 26px;
+  height: 28px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  clip-path: polygon(50% 0%, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%);
+  background: linear-gradient(160deg, #27324b, #141b2c);
+  position: relative;
+}
+
+.hex-emblem.hex-lg {
+  width: 36px;
+  height: 40px;
+}
+
+.trait-filter-item.is-active .hex-emblem,
+.trait-overview-card:hover .hex-emblem {
+  background: linear-gradient(160deg, #8b6a35, #47361a);
+}
+
+.hex-emblem-icon {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  opacity: 0.92;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.65));
+}
+
+.hex-emblem.hex-lg .hex-emblem-icon {
+  width: 21px;
+  height: 21px;
+}
+
+/* Main Content Area */
+.main-canvas {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.result-strip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-height: 30px;
+}
+
+.result-count {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.result-count strong {
+  color: var(--gold-bright);
+  font-variant-numeric: tabular-nums;
+}
+
+.active-trait-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.active-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 99px;
+  border: 1px solid rgba(216, 178, 110, 0.5);
+  background: rgba(216, 178, 110, 0.16);
+  color: var(--gold-bright);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.active-chip:hover {
+  background: rgba(216, 178, 110, 0.28);
+}
+
+.active-chip-icon {
+  width: 13px;
+  height: 13px;
+  object-fit: contain;
+}
+
+.active-chip-x {
+  font-size: 10px;
+  opacity: 0.75;
+  margin-left: 2px;
+}
+
+.btn-reset-all {
+  margin-left: auto;
+  padding: 4px 11px;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-reset-all:hover {
+  border-color: var(--gold-main);
+  color: var(--gold-bright);
+}
+
+/* ===================================================
+   CHAMPION GRID
+   =================================================== */
+.champions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 13px;
+}
+
+.champ-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--cost-border);
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.18s ease;
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  outline: none;
+}
+
+.champ-card:hover,
+.champ-card:focus-visible {
+  transform: translateY(-4px);
+  background: var(--bg-card-hover);
+  box-shadow:
+    0 14px 28px rgba(0, 0, 0, 0.55),
+    0 0 20px -4px var(--cost-glow);
+}
+
+.champ-card.is-inspected {
+  box-shadow:
+    0 0 0 2px var(--gold-bright),
+    0 12px 28px rgba(216, 178, 110, 0.32);
+}
+
+/* 7-Cost Prismatic Special Frame */
+.champ-card.is-prismatic {
+  border-color: transparent;
+  background:
+    linear-gradient(var(--bg-card), var(--bg-card)) padding-box,
+    linear-gradient(135deg, #6ef3ff 0%, #c084fc 35%, #f472b6 70%, #fde047 100%)
+      border-box;
+  border: 2px solid transparent;
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.5),
+    0 0 18px -4px rgba(167, 139, 250, 0.45);
+}
+
+.champ-card.is-prismatic:hover {
+  background:
+    linear-gradient(var(--bg-card-hover), var(--bg-card-hover)) padding-box,
+    linear-gradient(135deg, #6ef3ff 0%, #c084fc 35%, #f472b6 70%, #fde047 100%)
+      border-box;
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.6),
+    0 0 26px -2px rgba(124, 238, 255, 0.55);
+}
+
+.champ-portrait-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #0a0e18;
+}
+
+.champ-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.champ-card:hover .champ-portrait {
+  transform: scale(1.07);
+}
+
+.champ-portrait-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(8, 11, 18, 0.94) 0%,
+    rgba(8, 11, 18, 0.36) 38%,
+    rgba(8, 11, 18, 0) 68%
+  );
+  pointer-events: none;
+}
+
+.champ-cost-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px 2px 5px;
+  border-radius: 99px;
+  background: rgba(8, 11, 18, 0.82);
+  border: 1px solid var(--cost-border);
+  color: var(--cost-color);
+  font-size: 11px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  backdrop-filter: blur(4px);
+}
+
+.coin-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cost-color, var(--gold-main));
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.champ-card.is-prismatic .coin-dot {
+  background: linear-gradient(135deg, #6ef3ff, #e879f9, #fde047);
+}
+
+.champ-name-overlay {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 6px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.champ-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #f8fafc;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.champ-subtitle {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(216, 178, 110, 0.22);
+  border: 1px solid rgba(216, 178, 110, 0.45);
+  color: var(--gold-bright);
+  flex-shrink: 0;
+}
+
+/* Trait Pills Inside Champion Card */
+.champ-traits {
+  padding: 7px 7px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  background: linear-gradient(180deg, rgba(14, 19, 32, 0.95), #0e1320);
+}
+
+.champ-trait-pill {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  padding: 3px 6px;
+  border-radius: 6px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  background: rgba(255, 255, 255, 0.035);
+  color: #cdd6e6;
+  font-size: 11.5px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.champ-trait-pill:hover {
+  background: rgba(216, 178, 110, 0.15);
+  border-color: rgba(216, 178, 110, 0.42);
+  color: #fff;
+}
+
+.champ-trait-pill.cat-unique {
+  border-color: rgba(245, 166, 35, 0.25);
+  background: rgba(245, 166, 35, 0.07);
+  color: #f6d38b;
+}
+
+.champ-trait-pill.is-active {
+  background: rgba(216, 178, 110, 0.24);
+  border-color: var(--gold-main);
+  color: var(--gold-bright);
+  font-weight: 700;
+}
+
+.mini-trait-icon-wrap {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: rgba(8, 11, 18, 0.7);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.mini-trait-icon {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+  opacity: 0.92;
+}
+
+.mini-trait-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Grouped by Cost Sections */
+.grouped-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cost-group-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.cost-group-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: rgba(18, 25, 41, 0.9);
+  border: 1px solid var(--pill-border);
+  color: var(--pill-color);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cost-group-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(148, 163, 184, 0.24),
+    rgba(148, 163, 184, 0.03)
+  );
+}
+
+.cost-group-count {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===================================================
+   TRAIT OVERVIEW GRID
+   =================================================== */
+.trait-grid-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.section-title {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.section-accent {
+  width: 4px;
+  height: 16px;
+  border-radius: 99px;
+  background: var(--gold-main);
+}
+
+.section-accent.cat-origin {
+  background: linear-gradient(180deg, #6ef3ff, #3b82f6);
+}
+.section-accent.cat-class {
+  background: linear-gradient(180deg, #d8b26e, #f59e0b);
+}
+.section-accent.cat-unique {
+  background: linear-gradient(180deg, #e879f9, #f472b6);
+}
+
+.section-count {
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.trait-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 14px;
+}
+
+.trait-overview-card {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 14px 15px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(
+    165deg,
+    rgba(20, 27, 44, 0.92),
+    rgba(13, 18, 30, 0.96)
+  );
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.2s ease;
+}
+
+.trait-overview-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(216, 178, 110, 0.4);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.52);
+}
+
+.trait-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.trait-card-title-btn {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.trait-card-title-btn:hover .trait-card-name {
+  color: var(--gold-bright);
+}
+
+.trait-card-heading-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trait-card-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f8fafc;
+  transition: color 0.15s ease;
+}
+
+.trait-tier-pills {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.tier-pill {
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  min-width: 21px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 5px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid transparent;
+}
+
+.tier-pill.style-bronze {
+  background: rgba(180, 116, 70, 0.2);
+  border-color: rgba(205, 138, 90, 0.45);
+  color: #e2a77b;
+}
+
+.tier-pill.style-silver {
+  background: rgba(168, 183, 204, 0.18);
+  border-color: rgba(186, 200, 219, 0.45);
+  color: #d7e2f0;
+}
+
+.tier-pill.style-gold {
+  background: rgba(245, 185, 66, 0.2);
+  border-color: rgba(245, 185, 66, 0.55);
+  color: #fcd36a;
+}
+
+.tier-pill.style-prismatic {
+  background: linear-gradient(
+    135deg,
+    rgba(110, 243, 255, 0.24),
+    rgba(192, 132, 252, 0.28),
+    rgba(244, 114, 182, 0.24)
+  );
+  border-color: rgba(147, 197, 253, 0.65);
+  color: #e0f7ff;
+}
+
+.tier-pill.style-unique {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: rgba(251, 191, 36, 0.52);
+  color: #fde68a;
+}
+
+.trait-champ-total {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.trait-card-desc {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.trait-card-champs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.trait-mini-champ {
+  width: 54px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.trait-mini-champ:hover {
+  transform: translateY(-2px);
+}
+
+.trait-mini-champ.is-dimmed {
+  opacity: 0.28;
+}
+
+.trait-mini-avatar-wrap {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 2px solid var(--cost-border);
+  background: #0a0e18;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+.trait-mini-champ.cost-7 .trait-mini-avatar-wrap {
+  border-color: #7ceeff;
+  box-shadow: 0 0 12px rgba(147, 197, 253, 0.45);
+}
+
+.trait-mini-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.trait-mini-cost {
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  font-size: 9.5px;
+  font-weight: 800;
+  line-height: 1;
+  padding: 2px 4px;
+  border-radius: 4px;
+  background: rgba(8, 11, 18, 0.85);
+  color: var(--cost-color);
+}
+
+.trait-mini-label {
+  width: 100%;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.trait-mini-champ:hover .trait-mini-label {
+  color: #fff;
+}
+
+/* ===================================================
+   CHAMPION INSPECTOR DRAWER
+   =================================================== */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(4, 7, 14, 0.62);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: flex-end;
+  animation: fadeIn 0.16s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.champ-drawer {
+  position: relative;
+  width: 410px;
+  max-width: 92vw;
+  height: 100%;
+  background: linear-gradient(180deg, #121a2d 0%, #0b101c 100%);
+  border-left: 1px solid rgba(216, 178, 110, 0.28);
+  box-shadow: -16px 0 48px rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: slideIn 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(32px);
+    opacity: 0.4;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.drawer-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: rgba(8, 11, 18, 0.7);
+  color: var(--text-secondary);
+  font-size: 13px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: all 0.15s ease;
+}
+
+.drawer-close-btn:hover {
+  border-color: var(--gold-main);
+  color: #fff;
+}
+
+.drawer-hero {
+  padding: 22px 20px 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: radial-gradient(
+    circle at 18% 40%,
+    var(--cost-glow, rgba(216, 178, 110, 0.2)),
+    transparent 65%
+  );
+}
+
+.drawer-avatar-ring {
+  width: 82px;
+  height: 82px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2.5px solid var(--cost-border);
+  box-shadow: 0 0 24px -4px var(--cost-glow);
+  flex-shrink: 0;
+}
+
+.drawer-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.drawer-hero-info {
+  min-width: 0;
+  flex: 1;
+  padding-right: 28px;
+}
+
+.drawer-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.drawer-name {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.drawer-subtitle {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(216, 178, 110, 0.2);
+  color: var(--gold-bright);
+}
+
+.drawer-badges {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.drawer-cost-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: rgba(8, 11, 18, 0.65);
+  border: 1px solid var(--cost-border);
+  color: var(--cost-color);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.drawer-role-pill {
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: rgba(148, 163, 184, 0.14);
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.drawer-body {
+  overflow-y: auto;
+  padding: 18px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.drawer-section-title {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold-bright);
+  text-transform: uppercase;
+}
+
+.drawer-traits-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drawer-trait-box {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(20, 27, 44, 0.72);
+  border: 1px solid var(--border-subtle);
+}
+
+.drawer-trait-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.drawer-trait-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.drawer-trait-link:hover .drawer-trait-name {
+  color: var(--gold-bright);
+}
+
+.drawer-trait-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.drawer-trait-desc {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: pre-line;
+  line-height: 1.55;
+}
+
+.drawer-skill-desc {
+  margin: 0;
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: rgba(20, 27, 44, 0.65);
+  border: 1px solid var(--border-subtle);
+  font-size: 12.5px;
+  color: #d6deec;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.drawer-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.stat-cell {
+  padding: 9px 10px;
+  border-radius: 9px;
+  background: rgba(20, 27, 44, 0.65);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.stat-value {
+  font-size: 12.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.drawer-related-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Builder additions on ChampionCard & Drawer */
+.champ-info-btn {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(8, 11, 18, 0.78);
+  color: #e2e8f0;
+  font-size: 11px;
+  font-weight: 800;
+  font-style: italic;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease, background 0.15s ease;
+  z-index: 3;
+}
+
+.champ-card:hover .champ-info-btn,
+.champ-info-btn:focus-visible {
+  opacity: 1;
+}
+
+.champ-info-btn:hover {
+  background: var(--gold-main);
+  color: #080b12;
+  border-color: var(--gold-bright);
+}
+
+.champ-onboard-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(216, 178, 110, 0.92);
+  color: #0b0f1a;
+  font-size: 10px;
+  font-weight: 800;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.champ-card:hover .champ-onboard-badge {
+  left: 30px;
+}
+
+.champ-card.is-on-board {
+  box-shadow:
+    0 0 0 1.5px rgba(242, 210, 147, 0.6),
+    0 8px 20px rgba(216, 178, 110, 0.2);
+}
+
+.btn-drawer-add {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(216, 178, 110, 0.6);
+  background: rgba(216, 178, 110, 0.18);
+  color: var(--gold-bright);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-drawer-add:hover {
+  background: rgba(216, 178, 110, 0.3);
+}
+
+/* ===================================================
+   UNLOCKABLE CHAMPIONS & QUEST ANNOTATIONS
+   =================================================== */
+.unlock-filter-pill {
+  border-color: rgba(245, 158, 11, 0.35);
+  color: #fcd34d;
+}
+
+.unlock-filter-pill.is-active {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: #f59e0b;
+  color: #fef3c7;
+  box-shadow: 0 0 14px -3px rgba(245, 158, 11, 0.5);
+}
+
+.champ-top-left-badges {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+  z-index: 2;
+  transition: left 0.14s ease;
+}
+
+.champ-card:hover .champ-top-left-badges {
+  left: 30px;
+}
+
+.champ-top-left-badges .champ-onboard-badge {
+  position: static;
+}
+
+.champ-unlock-badge {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(17, 24, 39, 0.88);
+  border: 1px solid rgba(251, 191, 36, 0.6);
+  color: #fde68a;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.25;
+  backdrop-filter: blur(4px);
+}
+
+.champ-unlock-badge.is-blocked {
+  border-color: rgba(248, 113, 113, 0.72);
+  color: #fecaca;
+  background: rgba(69, 10, 10, 0.85);
+}
+
+.champ-card.is-level-gated .champ-portrait {
+  filter: saturate(0.55) brightness(0.82);
+}
+
+.champ-unlock-footer {
+  margin-top: auto;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px dashed rgba(245, 158, 11, 0.32);
+  color: #fcd34d;
+  font-size: 10.5px;
+  line-height: 1.35;
+}
+
+.champ-unlock-footer.is-blocked {
+  background: rgba(248, 113, 113, 0.1);
+  border-color: rgba(248, 113, 113, 0.36);
+  color: #fca5a5;
+}
+
+.unlock-footer-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gallery-viewport {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+
+.gallery-toolbar-wrap {
+  width: 100%;
+  max-width: var(--shell-max-width);
+  margin: 0 auto;
+  padding: 12px var(--shell-pad-x) 0;
+}
+
+.gallery-filter-card {
+  padding: 9px 14px;
+  border-radius: var(--radius-lg);
+  background: rgba(14, 19, 32, 0.88);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.gallery-viewport .workspace {
+  max-width: var(--shell-max-width);
+  padding: 12px var(--shell-pad-x) 36px;
+}
+
+.gallery-viewport .trait-sidebar {
+  top: 12px;
+  max-height: calc(100vh - 86px);
+}
+
+@media (max-width: 960px) {
+  .gallery-viewport {
+    overflow: visible;
+  }
+}
+
+/* TraitGrid mini lock icon */
+.trait-mini-lock {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  font-size: 9px;
+  line-height: 1;
+  padding: 1px 2px;
+  border-radius: 3px;
+  background: rgba(8, 11, 18, 0.82);
+}
+
+/* Champion Drawer Unlock Box */
+.drawer-unlock-box {
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    rgba(245, 158, 11, 0.14),
+    rgba(216, 178, 110, 0.06)
+  );
+  border: 1px solid rgba(245, 158, 11, 0.42);
+}
+
+.drawer-unlock-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.drawer-unlock-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #fde68a;
+}
+
+.drawer-unlock-lvl {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: rgba(8, 11, 18, 0.65);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  color: #fcd34d;
+}
+
+.drawer-unlock-cond {
+  margin: 0;
+  font-size: 12.5px;
+  color: #fef3c7;
+  line-height: 1.55;
+}
+
+/* Dynamic Match Collab Trait Pill Highlight */
+.champ-trait-pill.is-dynamic-collab {
+  border-color: rgba(245, 185, 66, 0.52);
+  background: linear-gradient(
+    90deg,
+    rgba(245, 185, 66, 0.18),
+    rgba(110, 243, 255, 0.08)
+  );
+  color: #fde68a;
+  font-weight: 600;
+}
+
+.champ-trait-pill.is-dynamic-collab:hover,
+.champ-trait-pill.is-dynamic-collab.is-active {
+  border-color: #fbbf24;
+  background: rgba(245, 185, 66, 0.28);
+  color: #fffbeb;
+}
+
+.collab-mini-tag {
+  margin-left: auto;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(245, 185, 66, 0.26);
+  color: #fef3c7;
+  flex-shrink: 0;
+}
+
+.drawer-trait-name .collab-mini-tag {
+  margin-left: 6px;
+  vertical-align: middle;
+}

@@ -1,0 +1,1454 @@
+{
+  "champions": {
+    "100572": {
+      "name": "Ahri",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Burn it Down",
+      "skillDesc": "Passive: Start combat with 6 fox-fires and gain 2/4/2 after casting, up to 14. Then enter a flow state, moving faster and empowering subsequent casts.\n\nActive: Launch all fox-fires at the target, each dealing magic damage. If in the flow, instead launch a heart at the target that deals magic damage and split the fox-fires among all enemies within 2 hexes of them."
+    },
+    "100573": {
+      "name": "Akali",
+      "subtitle": "K/DA",
+      "role": "Attack Assassin",
+      "skillName": "Sk8er Gurl",
+      "skillDesc": "Skateboard through the longest line of unpainted enemies, dealing physical damage to enemies hit and spray-painting them and any hexes along the path. Enemies covered in paint or standing in painted hexes are 10% Vulnerable.\n\nAfter every 3rd cast, ignite the paint, dealing physical damage to all enemies who are painted or are standing in a painted hex.\n\nVulnerable: Increase Damage Taken",
+      "unlockCondition": "12 unique star levels of K/DA without True Damage Akali unlocked."
+    },
+    "100574": {
+      "name": "Akali",
+      "subtitle": "True Damage",
+      "role": "Magic Fighter",
+      "skillName": "Killin' Like Domino",
+      "skillDesc": "B-Side Passive: After every 4 takedowns, gain 1/10/10 Player Health. (/4)\n\nActive: Rapidly slash through the current target, dealing magic damage, increased by 50% against Tanks. While casting, gain 25% Durability and become untargetable by attacks. \n\nAfterwards, blink over the target and throw a bomb that deals magic damage split amongst all enemies within 2/8/8 hexes.",
+      "unlockCondition": "Earn 320 True Damage Bling without K/DA Akali unlocked."
+    },
+    "100575": {
+      "name": "Alistar",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Blue Cow Crying in the Rain",
+      "skillDesc": "Heal , increased by up to 1 based on missing Health. Then slam the target, knocking up enemies within 3 hexes of them for 1.5/1.75/8 seconds and dealing magic damage to all enemies hit.",
+      "unlockCondition": "A Chain Vest equipped to a Caster or Marksman."
+    },
+    "100576": {
+      "name": "Alune",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Spotlight",
+      "skillDesc": "Call down a spotlight on the target, dealing magic damage. All enemies within 2 hexes of them split magic damage. If the target dies, split excess damage between the 2 nearest enemies.\n\nHeartsteel Upgrade: Fire 5 blasts at target that deal magic damage.",
+      "unlockCondition": "4 unique Heartsteel or Prodigy champions."
+    },
+    "100577": {
+      "name": "Amumu",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "So Sad and Lorn",
+      "skillDesc": "Heal . Toss bandages at the 4 nearest enemies, dealing magic damage and Stunning them for 1.25/1.5/1.75 seconds."
+    },
+    "100578": {
+      "name": "Annie",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "We DID Start the Fire",
+      "skillDesc": "Gain Shield for 4 seconds. Unleash a cone of fire, dealing magic damage to enemies. 1% Burn and Wound them for 4 seconds."
+    },
+    "100579": {
+      "name": "Aphelios",
+      "subtitle": "",
+      "role": "Attack Marksman",
+      "skillName": "BANG BANG BANGERS",
+      "skillDesc": "Passive: Gain a Chakram every 4 attacks, up to 15. Attacks deal bonus physical damage for every Chakram equipped. After collecting 15, gain 30%/500%/1000% Attack Damage and infinite range.\n\nActive: Fire bolts at the 3 nearest enemies that deal physical damage, then split into 16 bolts that deal physical damage to enemies they pass through. Gain 0.75 Attack Speed for 4 seconds.\n\nHeartsteel Upgrade: Start combat with 5 Chakrams equipped.",
+      "unlockCondition": "2-star Alune or Yone."
+    },
+    "100580": {
+      "name": "Ashe",
+      "subtitle": "",
+      "role": "Attack Marksman",
+      "skillName": "Feelin' Shot Shot Shot",
+      "skillDesc": "The next 6 attacks have Attack Speed and are replaced with flurries of 3 arrows. Each arrow deals physical damage.",
+      "unlockCondition": "A Beach Pop champion with 2 items."
+    },
+    "100581": {
+      "name": "Aurora",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Between Worlds Apart",
+      "skillDesc": "Blink away and fire a blast through the best line. The blast deals magic damage to the 2 highest Health enemies, and magic damage to the rest. Then, blink back."
+    },
+    "100582": {
+      "name": "Bard",
+      "subtitle": "",
+      "role": "Magic Marksman",
+      "skillName": "Come Chime With Me",
+      "skillDesc": "Passive: Gain the Horn of the Traveler. While equipped, casts generate XP and attacks grant bonus Mana.\n\nActive: Summon a wave of meeps that deal magic damage to enemies hit, reduced by 0.3 for each one it passes through (minimum 25%)."
+    },
+    "100583": {
+      "name": "Baron Nashor",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Assemble the Ensemble",
+      "skillDesc": "Summon an 8-man orchestra and a Riff Herald, knocking up all enemies for 1 seconds. Deal physical damage and magic damage split among all enemies.\n\nEach minion attacks 4 times, with each attack dealing physical damage.",
+      "unlockCondition": "Collect all 5 members of Baron's ensemble. / Deal 60000 damage with your strongest Malzahar."
+    },
+    "100584": {
+      "name": "Braum",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Percussive Slam",
+      "skillDesc": "Gain Shield for 4 seconds. Then slam the ground, dealing magic damage to adjacent enemies and Stunning them for 1.5 seconds."
+    },
+    "100585": {
+      "name": "Briar",
+      "subtitle": "",
+      "role": "Attack Assassin",
+      "skillName": "Snack Attack",
+      "skillDesc": "Heal and kick a snack at the furthest enemy within 3 hexes. Dash toward it, dealing physical damage in a 1 hex area.\n\nThen chow down, gaining 200% Attack Speed for the next 3 attacks and replacing them with slashes that deal physical damage."
+    },
+    "100586": {
+      "name": "Camille",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Hookshot Through the Heart",
+      "skillDesc": "Passive: When the target dies, hookshot to the next one and deal physical damage to them.\n\nActive: Do a sweeping kick, dealing physical damage in a cone."
+    },
+    "100587": {
+      "name": "Draven",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "You Spin Me Round (Like An Axe)",
+      "skillDesc": "Throw a massive spinning record at the target, dealing physical damage. The record leaves behind a vortex that lasts 3 seconds and deals physical damage per second split amongst enemies within 1 hex."
+    },
+    "100588": {
+      "name": "Dr. Mundo",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Big Business",
+      "skillDesc": "Passive: While Dr. Mundo has 3000 max Health or more, he becomes Pumped Up, gaining 25%/300%/300% max Health and causing attacks to deal an additional magic damage.\n\nActive: Restore Health over 5/3.5/3.5 seconds and deal magic damage each second to all enemies within 2/5/5 hexes."
+    },
+    "100589": {
+      "name": "Ekko",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Turn Back Time",
+      "skillDesc": "Passive: Rewind 30% of damage taken over 4 seconds.\n\nActive: Instantly heal all damage being rewinded + Health. Then whack the current target for magic damage."
+    },
+    "100590": {
+      "name": "Elise",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Cocoon",
+      "skillDesc": "Transform into Spider Form, gaining Health. Then, fire webbing at the enemy that dealt the most damage this round, Stunning the first enemy hit for 1.5 seconds and dealing magic damage.\n\nSubsequent casts heal , then fire webbing."
+    },
+    "100591": {
+      "name": "Evelynn",
+      "subtitle": "",
+      "role": "Magic Fighter",
+      "skillName": "Villainous",
+      "skillDesc": "Passive: At combat start, teleport behind the current target, then become enshrouded for 15 seconds. While enshrouded, become untargetable to attacks and gain 0.5 Durability if at least 3 other allies are alive.\n\nActive: Deal magic damage to the current target and magic damage to other enemies in a semicircle. Ignore 0.4 of enemy Magic Resist.",
+      "unlockCondition": "3 unique K/DA or Renegade champions."
+    },
+    "100592": {
+      "name": "Ezreal",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Bite the Bullet",
+      "skillDesc": "Fire a missile that marks the target, then fire a second blast that detonates it. The explosion deals physical damage to the target and physical damage to enemies within 1 hex.\n\nHeartsteel Upgrade: Detonation deals 0.25 more damage. Every 3rd cast hits enemies in a 2 hex radius instead."
+    },
+    "100593": {
+      "name": "Galio",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Blow Up a Storm",
+      "skillDesc": "Gain Shield for 4 seconds. Stun for 1 second and deal magic damage to the enemy that's dealt the most damage this combat."
+    },
+    "100594": {
+      "name": "Garen",
+      "subtitle": "",
+      "role": "Attack Tank",
+      "skillName": "Sword of Truth",
+      "skillDesc": "Heal , then fire a wave towards the current target, dealing physical damage to enemies hit and 10% Weakening them for 4 seconds. \n\nWeaken: Reduce Damage Dealt"
+    },
+    "100595": {
+      "name": "Gnar",
+      "subtitle": "",
+      "role": "Hybrid Specialist",
+      "skillName": "Hard Rock",
+      "skillDesc": "Passive: Every 3rd attack is replaced with a rock that deals physical damage and grants Gnar Attack Speed."
+    },
+    "100596": {
+      "name": "Gragas",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Fan Clubbing",
+      "skillDesc": "Become boisterous for 5 seconds, restoring Health per second and dealing bonus magic damage on attack.\n\nFor every 3-star K/DA ally, increase both effects by 12%. (Total Increase: )"
+    },
+    "100597": {
+      "name": "Graves",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Left Hand Free",
+      "skillDesc": "For the next 2 attacks, gain 125% Attack Speed, dash to targets, and replace attacks with a cone of 5 bullets that deal physical damage each. On kill, empower an additional attack."
+    },
+    "100598": {
+      "name": "Gwen",
+      "subtitle": "",
+      "role": "Magic Fighter",
+      "skillName": "Glimmer in the Night",
+      "skillDesc": "Passive: Attacks deal bonus magic damage to the target and to other enemies in a cone. Dash to new targets.\n\nActive: Summon a massive pair of scissors over the battlefield. After a short delay, snip a horizontal line on the target, dealing magic damage to all enemies hit + split between them. If 1 or fewer enemies are hit, refund 50/200/200 Mana.",
+      "unlockCondition": "Ionic Spark fans cheer 250 times."
+    },
+    "100599": {
+      "name": "Illaoi",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Smash-Hit Royalties",
+      "skillDesc": "Active: Heal and deal magic damage in a 2 hex line.\n\nQuest: On cast during player combat, Illaoi gains 2 Fame + 1 more for every 10g you have, up to 70g. At 185 Fame, Illaoi goes Platinum, gaining 15% Durability and dropping 1 gold on cast instead. \n\n(Current Fame: /185)Illaoi has gone Platinum! (Gold Generated: )"
+    },
+    "100600": {
+      "name": "Janna",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Hymn of the Heaven's Gale",
+      "skillDesc": "Fire celestial dragons at up to 3 nearby enemies, each dealing magic damage.\n\nAfter 4/1/1 casts, the arena is enveloped by the Heaven's Gale, dealing magic damage to every enemy over 45 seconds.",
+      "unlockCondition": "Earn 25 interest while fielding Xayah."
+    },
+    "100601": {
+      "name": "Jax",
+      "subtitle": "",
+      "role": "Magic Fighter",
+      "skillName": "Instant Crush",
+      "skillDesc": "Bash the current target, dealing magic damage and healing for 0.2 of damage dealt. Gain Attack Speed for the rest of combat.\n\nEDM Upgrade: Fire beams at the 2 nearest enemies that deal magic damage, reduced by for each enemy they pass through."
+    },
+    "100602": {
+      "name": "Jhin",
+      "subtitle": "",
+      "role": "Attack Specialist",
+      "skillName": "String Quartet",
+      "skillDesc": "Passive: Convert 1% bonus Attack Speed into 0.8% Attack Damage.\n\nAttacks summon violins that attack in unison, dealing physical damage and Captivating the target for 4 seconds. Every 4th attack is empowered, dealing physical damage and resetting the violins.\n\nOn the 4th sequence onwards, all violins remain out, Jhin gains infinite range, and attacks pierce, dealing 60% reduced damage for each target hit."
+    },
+    "100603": {
+      "name": "Jinx",
+      "subtitle": "",
+      "role": "Attack Marksman",
+      "skillName": "Boom Boom POW POW",
+      "skillDesc": "Rapidly fire missiles at nearby enemies, each dealing physical damage.",
+      "unlockCondition": "3 items on an Ionic Spark or Hitmaker champion."
+    },
+    "100604": {
+      "name": "Kai'Sa",
+      "subtitle": "",
+      "role": "Attack Marksman",
+      "skillName": "Make it Rain",
+      "skillDesc": "Passive: Every 3 attacks, fire 3 missiles that deal physical damage. \n\nActive: Gain 0.15 Attack Speed for the rest of combat."
+    },
+    "100605": {
+      "name": "Karthus",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Requiem",
+      "skillDesc": "After a brief delay, deal magic damage to the current target. If they die, recast this ability at 70% effectiveness."
+    },
+    "100606": {
+      "name": "Katarina",
+      "subtitle": "",
+      "role": "Magic Fighter",
+      "skillName": "Blade Sonata",
+      "skillDesc": "Twirl, slashing adjacent enemies for magic damage. Then, eviscerate the current target, dealing magic damage to them. Enemies hit are Captivated for 8 seconds. \n\nCaptivated enemies grant bonuses to Classical champions."
+    },
+    "100607": {
+      "name": "Kayle",
+      "subtitle": "",
+      "role": "Magic Marksman",
+      "skillName": "Stairway to Hell",
+      "skillDesc": "Passive: Attacks deal bonus magic damage.\n\nActive: For 4 seconds, gain 80% Attack Speed, infinite range, and summon a sword with each attack. Afterwards, rain swords on the target, dealing to all enemies within 2 hexes, plus magic damage to the target for each sword.",
+      "unlockCondition": "4 unique Pentakill or Swiftstriker champions."
+    },
+    "100608": {
+      "name": "Kayn",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Shadow of the Night",
+      "skillDesc": "Dash and swipe, dealing physical damage to enemies in a 2 hex line.\n\nHeartsteel Upgrade: At 0.7 Health, turn into the Shadow Assassin, briefly becoming untargetable and dealing 0.35 bonus magic damage for the rest of combat."
+    },
+    "100609": {
+      "name": "Kennen",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Electric Shock",
+      "skillDesc": "Passive: Reduce all incoming damage by . Every second, zap adjacent enemies, dealing magic damage."
+    },
+    "100610": {
+      "name": "Kobuko",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Pump It Up!",
+      "skillDesc": "Passive: Your strongest Kobuko gains bonus Health equal to 75% of your Hyperpop Hype. (Current Health: )\n\nActive: Amp Up for 8 seconds, healing each second.",
+      "unlockCondition": "2-star Ziggs with 1 item"
+    },
+    "100611": {
+      "name": "K'Sante",
+      "subtitle": "",
+      "role": "Attack Tank",
+      "skillName": "In Your House!",
+      "skillDesc": "Gain Shield for 4 seconds. Charge and push the target, Stunning them and other enemies hit for 1.25 seconds. Then slam them, dealing physical damage. After charging, Taunt nearby enemies.\n\nHeartsteel Upgrade: Gain 2525 Armor and Magic Resist and deal bonus physical damage on attack."
+    },
+    "100612": {
+      "name": "Lee Sin",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Celestial Combo To Impress The Heavens",
+      "skillDesc": "Unleash a devastating -part combo attack, starting from Dragon Slam and performing moves in sequence. Subsequent casts increase the length of the combo.\n\nDragon Slam: Deal physical damage to the target. Other enemies within 2 hexes take 40% of the damage.\n\nTempest Spin: Deal physical damage to the target, knocking them up for 1/1/10 second. Other enemies within 1 hex take 50% of the damage.\n\nCelestial Punch: Deal physical damage to the target and mark them. If they are already marked, the punch strikes their core, dealing 400% bonus true damage.",
+      "unlockCondition": "Deal 40 player damage while fielding Xayah."
+    },
+    "100613": {
+      "name": "Leona",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Coordinated Light Show",
+      "skillDesc": "Gain Shield for 4 seconds. Call down 7/25/25 beams of light on nearby enemies, each dealing magic damage and reducing their target's Magic Resist by 4."
+    },
+    "100614": {
+      "name": "Lillia",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "We Love You K/DA",
+      "skillDesc": "Heal Health and strike the target, dealing magic damage to enemies in a 1 hex radius and 10% Weakening them for 5 seconds. \n\nWeaken: reduce Damage Amp"
+    },
+    "100615": {
+      "name": "Locke",
+      "subtitle": "",
+      "role": "Magic Assassin",
+      "skillName": "Pursue Sin (The Soul Nail Song)",
+      "skillDesc": "Passive: Attacks deal bonus magic damage. All damage Locke deals to enemies is increased by 0.15 for each mark he has applied to them.\n\nActive: Hurl 3 Soul Nails at the furthest enemy within 4 hexes, each dealing magic damage and marking all enemies hit. Then, teleport to the enemy and deal magic damage."
+    },
+    "100616": {
+      "name": "Lucian",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Relentless Pursuit",
+      "skillDesc": "Dash to a nearby hex, then fire 2 shots at target that each deal physical damage."
+    },
+    "100617": {
+      "name": "Lulu",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Hype Girl",
+      "skillDesc": "Rotate between 2 effects:\n\nWhimsy!: Grant an ally decaying Attack Speed and magic damage on hit for 5 seconds. \n\nWild Growth: Increase an ally's Health by for 5 seconds. While active, adjacent enemies take magic damage each second.",
+      "unlockCondition": "Have your Hyperpop champions cast 10 times with the trait active."
+    },
+    "100618": {
+      "name": "Lux",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Lux Lux Beam!",
+      "skillDesc": "Toss a prism into the air, then blast it with a beam of light. The beam splits, dealing magic damage to the target, and to another nearby enemy. For each one that dies, gain 8 Mana."
+    },
+    "100619": {
+      "name": "Malzahar",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Forbidden Cacophony",
+      "skillDesc": "Fire a beam at the target for 2 seconds, dealing magic damage. The energy rhythmically explodes 4 times, 30% Shredding enemies in a 1 hex area for 4 seconds, and dealing magic damage each time.\n\nShred: reduce Magic Resist"
+    },
+    "100620": {
+      "name": "Mel",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Chain of Blues",
+      "skillDesc": "Fire 30/60/60 missiles split between the 3 closest enemies that each deal magic damage and apply a stack of Blues. For every 3 stacks of Blues, enemies take 5% more damage from this Ability."
+    },
+    "100621": {
+      "name": "Miss Fortune",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Pinball Wizard",
+      "skillDesc": "Fire a pinball towards the target, dealing physical damage. After hitting an enemy, it continues bouncing until damaging enemies 12 times, reducing its damage by 30% each hit. (Minimum damage: 20%)"
+    },
+    "100622": {
+      "name": "Mordekaiser",
+      "subtitle": "",
+      "role": "Magic Fighter",
+      "skillName": "Hand of Doom",
+      "skillDesc": "Briefly gain 40% Durability. Summon a claw that deals magic damage in a massive line. The 4 closest enemies take 25% more damage and are pulled towards Mordekaiser.\n\nFor the rest of combat, gain 20% Omnivamp, +1 Attack Range, and replace attacks with a slam that deals magic damage to the target and damage to other enemies within 2 hexes.",
+      "unlockCondition": "9 unique star levels of Pentakill."
+    },
+    "100623": {
+      "name": "Nasus",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Patron of the Arts",
+      "skillDesc": "Create a magnificent 2 hex field that lasts 5 seconds. While active, heal each second and allies within the field heal . Enemies take magic damage and are Captivated if they have less max Health than Nasus.\n\nCaptivated enemies grant bonuses to Classical champions."
+    },
+    "100624": {
+      "name": "Neeko",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "K/DA Fan Club",
+      "skillDesc": "Convene the K/DA fan club, throwing 3 confetti streams at the target that each deal magic damage. If they kill, permanently gain 1% Ability Power.\n\nCurrent Bonus: Ability Power"
+    },
+    "100625": {
+      "name": "Nidalee",
+      "subtitle": "",
+      "role": "Magic Fighter",
+      "skillName": "Pounce Party/Dance of Life",
+      "skillDesc": "Pounce Party: Pounce 4/99/99 times on enemies, dealing magic damage, increased by 40%/75%/75% each pounce.\n\nDance of Life: Heal . Hurl a javelin at the target, dealing magic damage and scattering 3 flowers around them. Flowers deal magic damage to enemies in a 1 Hex radius after a brief delay.\n\nCasts Pounce Party in Cougar Form and Dance of Life in Human form."
+    },
+    "100626": {
+      "name": "Nunu & Willump",
+      "subtitle": "",
+      "role": "Magic Specialist",
+      "skillName": "It's the Time to Disco!",
+      "skillDesc": "Passive: Gain 10/40/40 Mana Regen. Slowly roll around a disco ball, dealing magic damage to all enemies it passes through.\n\nActive: For the rest of combat, move faster and increase the size and damage of the disco ball by 30%/200%/200%."
+    },
+    "100627": {
+      "name": "Olaf",
+      "subtitle": "",
+      "role": "Attack Tank",
+      "skillName": "Ragnarok 'n' Roll",
+      "skillDesc": "Passive: On attack, heal . \n\nOn death, instead heal to full and gain 100% Attack Speed, but continuously lose 22% max Health each second."
+    },
+    "100628": {
+      "name": "Pyke",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Execute Gon' Give it to Ya",
+      "skillDesc": "Passive: Whenever an enemy drops below max Health, instantly cast on them, then dash back to the current target.\n\nActive: Deal physical damage to the target and to all other enemies in an X shape. Execute any enemies below Health.",
+      "unlockCondition": "Have 85 or more gold at the end of combat."
+    },
+    "100629": {
+      "name": "Qiyana",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Shuffled Playlist",
+      "skillDesc": "Passive: Qiyana's ring changes color periodically, giving her Ability bonus effects.\n\nActive: Dash to strike enemies in a line, dealing physical damage to the target and to other enemies hit.\n\nRed: Deal 20% bonus damage.\nGreen: Heal for 20% of damage dealt.\nBlue: Refund 10 Mana.\nGold: Gain 1 gold and randomly use another effect. (Gold Gained: )"
+    },
+    "100630": {
+      "name": "Rakan",
+      "subtitle": "",
+      "role": "Magic Assassin",
+      "skillName": "Fly like a Peacock",
+      "skillDesc": "Dash to a nearby group of enemies, then fling 8/8/32 feathers split amongst enemies within 1 hex, each dealing magic damage.\n\nThe main Rakan hits enemies within 2 hexes and briefly knocks up them up.",
+      "unlockCondition": "Win 4 combats in a row at Level 8+ / Lose 3 combats in a row at Level 8+"
+    },
+    "100631": {
+      "name": "Rell",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Rhythm Blaster / Metal Pony Club",
+      "skillDesc": "Rhythm Blaster: For 4 seconds, gain Shield and summon 3 speakers. Each second, they blast a wave of sound, dealing magic damage to enemies hit.\n\nMetal Pony Club: Slam into a crowd of enemies, dealing magic damage to the center enemy and damage split among enemies within 2 hexes.\n\nCasts Rhythm Blaster while unmounted and Metal Pony Club while mounted."
+    },
+    "100632": {
+      "name": "Renata Glasc",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Hostile Measures",
+      "skillDesc": "Fire a musical bar at the target, applying 2 stacks of Toxin. Toxin stacks deal magic damage over 15 seconds. Additionally, apply 1 stack of Toxin to 2 nearby enemies, prioritizing unpoisoned enemies. \n\nEnemies are Captivated for 3 seconds upon Toxin application, increased to 6 seconds if their star level is less than Renata's.\n\nCaptivated enemies grant bonuses to Classical champions."
+    },
+    "100633": {
+      "name": "Renekton",
+      "subtitle": "",
+      "role": "Attack Tank",
+      "skillName": "Crocodile Rock",
+      "skillDesc": "Grow larger, gaining max Health for the rest of combat. Then spin, dealing physical damage to adjacent enemies."
+    },
+    "100634": {
+      "name": "Samira",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Bullets N' Roses",
+      "skillDesc": "Passive: When Samira critically strikes an enemy, they become Captivated for 7 seconds.\n\nActive: Fire 10 bullets at the current target, each dealing damage.\n\nCaptivated enemies grant bonuses to Classical champions.",
+      "unlockCondition": "2 items on a Classical, Renegade, or Trickshot champion."
+    },
+    "100635": {
+      "name": "Senna",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Reverberation Devastation",
+      "skillDesc": "Blast the target, dealing physical damage and marking them. If they are marked, detonate it instead, dealing damage.\n\nOn detonation or killing a marked enemy, gain 8% Damage Amp until the end of combat."
+    },
+    "100636": {
+      "name": "Seraphine",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Livestream of Note",
+      "skillDesc": "Indie: Release a stream of notes at the target while posing for the fans, dealing magic damage over 2.5 seconds.\n\nRising Star: Release bonus notes at nearby enemies.\n\nSuperstar: Toss high notes at every enemy.",
+      "unlockCondition": "Reroll 4 times before Stage 2 Carousel."
+    },
+    "100637": {
+      "name": "Sett",
+      "subtitle": "",
+      "role": "Attack Tank",
+      "skillName": "Live My Life",
+      "skillDesc": "Passive: Gain 30% more max Health from all sources.\n\nActive: Heal . Strike the target twice, dealing physical damage on each hit.\n\nHeartsteel Upgrade: Every 4 seconds, heal 0.04 max Health, increased by up to 1 based on missing Health."
+    },
+    "100638": {
+      "name": "Shyvana",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Dragon Force",
+      "skillDesc": "Passive: At 70%/95%/70% Health, transform into Dragon Form. While transformed, gain 250/450/3000 max Health, 150%/250%/150% Attack Speed, and every 3rd attacks deals bonus magic damage in a 1 hex area.\n\nActive: Gain Shield for 4 seconds."
+    },
+    "100639": {
+      "name": "Smeech",
+      "subtitle": "",
+      "role": "Attack Specialist",
+      "skillName": "Upswing",
+      "skillDesc": "Passive: Gain between 1/4/4 and 4/10/10 Beats per attack. Every 4 seconds, cast.\n\nActive: Gain Shield for 3/10/10 seconds and deal physical damage to all enemies within 2 hexes. Then strike the current target 4 times, each dealing physical damage + per Beat.\n\nAfter unleashing Beats, gain an emblem of a trait you don't have active and increase the number of Beats required.\n\n(Unleashed Beats: /)",
+      "unlockCondition": "Activate 9 or more non-unique traits."
+    },
+    "100640": {
+      "name": "Sona",
+      "subtitle": "",
+      "role": "Magic Specialist",
+      "skillName": "feat. Sona",
+      "skillDesc": "Passive: Cannot attack, instead every 3 seconds, gain Mana, deal magic damage to the 3/10/10 nearest enemies, and 2/5/5 allies gain Shield for 3/10/10 seconds. Sona is Unstoppable.\n\nActive: Unleash a sonic wave across the battlefield, dealing magic damage split between all enemies and Stunning them for 2/30/30 seconds. Allies gain Shield split amongst allies for 5/10/10 seconds.",
+      "unlockCondition": "Collab champions are inspired 20 times during player combat."
+    },
+    "100641": {
+      "name": "Swain",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "A Cruel Devil's Thesis",
+      "skillDesc": "Enter Demon Form, gaining max Health and dealing magic damage to adjacent enemies every second. Subsequent casts heal and increase damage by ."
+    },
+    "100642": {
+      "name": "Syndra",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Serve's Up",
+      "skillDesc": "Spike a volleyball at target, dealing magic damage. It bounces to an enemy behind them with the least items, dealing magic damage."
+    },
+    "100643": {
+      "name": "Taliyah",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Crowd Surfing",
+      "skillDesc": "Throw 3 rocks at the target, each dealing magic damage.\n\nEvery 3/1/1rd cast, quickly reposition and surf in a line instead. Enemies hit take + max Health magic damage and are briefly knocked up.",
+      "unlockCondition": "A champion of each cost starts in a Beach Pop hex."
+    },
+    "100644": {
+      "name": "Taric",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Good Reverberations",
+      "skillDesc": "Grant Shield to Taric and a nearby damaged ally for 4 seconds."
+    },
+    "100645": {
+      "name": "Teemo",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Going Viral",
+      "skillDesc": "Passive: Attacks apply Viral, dealing magic damage over 15 seconds. Infected enemies become zombies on death, seeking out unaffected enemies and exploding, dealing damage to adjacent enemies and applying Viral.\n\nActive: Launch a mushroom that applies Viral to enemies in a 3 hex radius and deals magic damage, reduced by 0.2 per hex away from the center.",
+      "unlockCondition": "Collect 900 Hyperpop Hype."
+    },
+    "100646": {
+      "name": "Thresh",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Dark Passage (Reprise)",
+      "skillDesc": "Passive: Every 6 seconds, Captivate the farthest enemy who is not already Captivated for 12 seconds.\n\nActive: Heal . Then drain max Health from up to 3 nearby enemies over 3 seconds. While draining, gain 15% Durability.\n\nCaptivated enemies grant bonuses to Classical champions.",
+      "unlockCondition": "Enemies spend 275 seconds Captivated by Classical."
+    },
+    "100647": {
+      "name": "Tibbers",
+      "subtitle": "",
+      "role": "Attack Tank",
+      "skillName": "Girl's Best Friend",
+      "skillDesc": "Passive: At 30% Health or when your strongest Annie dies, become enraged, gaining 300/500/800 max Health, 100% Attack Damage, and 200% Attack Speed that decays over 6 seconds.\n\nActive: Gain Shield for 4 seconds. If enraged, refresh the decaying Attack Speed.",
+      "unlockCondition": "2-star Annie holding 1 item."
+    },
+    "100648": {
+      "name": "Tristana",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Head Banger",
+      "skillDesc": "Throw bombs at 3 nearby enemies and detonate them, each dealing physical damage. The final blast deals damage instead.",
+      "unlockCondition": "Get 5 kills with Hyperpop active."
+    },
+    "100649": {
+      "name": "Twisted Fate",
+      "subtitle": "",
+      "role": "Magic Marksman",
+      "skillName": "Wildcard Cortado",
+      "skillDesc": "Passive: At Combat Start, draw a card for each champion in the shop. If your shop has refreshed this round, gain loot based on the cards drawn!\n\n1 or 2 of a Kind: 1/100/100 Gold\n3 of a Kind: Random champion\n4 of a Kind: Mystery Box\n5 of a Kind: Royale Mystery Box!\n\nActive: The next 5 attacks gain 1 Attack Speed and are replaced with cards that deal magic damage to the target and magic damage to 2 nearby enemies."
+    },
+    "100650": {
+      "name": "Varus",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "One Thousand Arrows",
+      "skillDesc": "Fire a hail of arrows, dealing physical damage to the target and damage to adjacent enemies. 20% Slow them for 4 seconds.\n\nSlow: Reduce Attack Speed"
+    },
+    "100651": {
+      "name": "Vayne",
+      "subtitle": "",
+      "role": "Attack Marksman",
+      "skillName": "Darkest Hour",
+      "skillDesc": "Passive: On cast or when hit, tumble and gain Durability for 2 seconds. (4 second cooldown)\n\nActive: Gain demonic power, enhancing the next 3 attacks to deal physical damage + 2%/3%/20% of the target's max Health as true damage.",
+      "unlockCondition": "5 unique star levels of Rock or Trickshot."
+    },
+    "100652": {
+      "name": "Vi",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Drop the Beatdown",
+      "skillDesc": "Summon 2 giant hologram fists. Gain Shield for 2 seconds and grant Shield to 2/10/10 nearby allies. Slam the target 5/40/40 times, each dealing physical damage to them and damage to all other enemies within 2 hexes.\n\nEDM Upgrade: Slam one more time and heal 0.15 of damage dealt by this ability."
+    },
+    "100653": {
+      "name": "Viego",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Singled Out",
+      "skillDesc": "Summon swords around the target. After a brief delay, impale them, dealing physical damage per sword.\n\nEvery 8 takedowns, gain a permanent sword. (Current Takedowns: )"
+    },
+    "100654": {
+      "name": "Vladimir",
+      "subtitle": "",
+      "role": "Magic Fighter",
+      "skillName": "The Opera Phantom",
+      "skillDesc": "Passive: Gain 0.3/1/1 Omnivamp. Debuffed enemies are Captivated.\n\nActive: Deal magic damage to the 3 nearest enemies and Captivate them for 3 seconds. \n\nEvery 5/1/1th cast, drop a chandelier on the board. It deals magic damage to all enemies, reduced by 0.1 per hex they are away from the epicenter.\n\nDebuffs: Burn, Wound, Shred, Sunder, Mana Reave, Weaken, Slow, Vunerable",
+      "unlockCondition": "Only 1 champion in the 2 front rows of the battlefield."
+    },
+    "100655": {
+      "name": "Wukong",
+      "subtitle": "",
+      "role": "Attack Tank",
+      "skillName": "The Tricks of the Many Mythical Tricksters",
+      "skillDesc": "Heal and send out 6 clones in a 2 Hex circle that quickly return. Clones steal 5 Armor and Magic Resist from enemies they pass through and deal physical damage. When they return, Wukong gains the stolen defenses.",
+      "unlockCondition": "Allies deal 25000 damage while fielding Xayah."
+    },
+    "100656": {
+      "name": "Xayah",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Feathers Flying Like Leaves on the Wind",
+      "skillDesc": "Summon 30/60/60 feathers that strike the target, each dealing physical damage and reducing Armor by 1."
+    },
+    "100657": {
+      "name": "Yasuo",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Last Breath",
+      "skillDesc": "Dash and thrust forward, dealing physical damage to enemies in a line.\n\nEvery 3rd cast, knock up the target and deal physical damage. Then slam them down, dealing physical damage to enemies within 1/2/1 Hex.",
+      "unlockCondition": "6 unique star levels of True Damage or Slayer champions."
+    },
+    "100658": {
+      "name": "Yone",
+      "subtitle": "",
+      "role": "Attack Fighter",
+      "skillName": "Two Sides",
+      "skillDesc": "Passive: This ability scales Attack Damage or Ability Power, whichever is higher. Attacks deal physical damage.\n\nActive: Rapidly strike the target and up to 2 nearby enemies 10/30/30 times, each dealing physical damage. After the assault, unleash a massive slash that deals physical damage to target.\n\nHeartsteel Upgrade: Casts strike 2 more times and ignore 0.250.25 of Armor."
+    },
+    "100659": {
+      "name": "Yorick",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Danse Macabre",
+      "skillDesc": "Play an epic solo, restoring Health and creating a 2 Hex zone that deals magic damage each second to enemies. The final note deals damage to enemies within and 20% Slows them for 4 seconds.\n\nSlow: Reduce Attack Speed"
+    },
+    "100660": {
+      "name": "Yunara",
+      "subtitle": "",
+      "role": "Attack Marksman",
+      "skillName": "Cultivation of Teen Spirit",
+      "skillDesc": "For the rest of combat, attacks fire an additional orb that deals physical damage."
+    },
+    "100661": {
+      "name": "Yuumi",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Girl, Put Your Records On (Your Head)",
+      "skillDesc": "Throw a spinning disc that deals magic damage and stacks on the target's head, reducing their Magic Resist by 1 every second. \n\nWhen they have discs, the stack topples over, dealing 0.4 of the stacked discs' total damage to the target and another 0.4 split among 4 nearby enemies.\n\nIf an enemy dies with a disc, it passes to another enemy."
+    },
+    "100662": {
+      "name": "Zac",
+      "subtitle": "",
+      "role": "Magic Tank",
+      "skillName": "Cannonball!",
+      "skillDesc": "Charge up for 2/1/2 seconds, gaining 15%/50%/50% Durability and healing for . Then leap and crash on the target, dealing magic damage to adjacent enemies and briefly knocking them up.",
+      "unlockCondition": "5 unique Beach Pop or Juggernaut champions."
+    },
+    "100663": {
+      "name": "Zeri",
+      "subtitle": "",
+      "role": "Attack Caster",
+      "skillName": "Lasers After Midnight",
+      "skillDesc": "Quickly dash around the arena, aiming 6 lasers at the current target. Lasers fire in rapid succession, each dealing physical damage to enemies hit and ignoring 0.4 of their Armor."
+    },
+    "100664": {
+      "name": "Ziggs",
+      "subtitle": "",
+      "role": "Magic Marksman",
+      "skillName": "GlitterBOM3S",
+      "skillDesc": "Passive: Attacks deal bonus magic damage.\n\nActive: Throw a bomb at the target that deals magic damage to them and magic damage to adjacent enemies."
+    },
+    "100665": {
+      "name": "Zoe",
+      "subtitle": "",
+      "role": "Magic Caster",
+      "skillName": "Paddle Ball",
+      "skillDesc": "Fire a paddle ball backwards and redirect it towards the farthest enemy, dealing magic damage to the first enemy hit. If they die, the ball ricochets, dealing excess damage to the next enemy hit."
+    }
+  },
+  "traits": {
+    "DA_Akali_TrueDamage19_UniqueTrait": {
+      "name": "Freestyle",
+      "description": "Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health."
+    },
+    "DA_Alistar19_UniqueTrait": {
+      "name": "Country",
+      "description": "Combat start: If your strongest Alistar has over 450 bonus Health, he gains 0.15 Durability.\n\nCurrent: Bonus"
+    },
+    "DA_Amumu19_UniqueTrait": {
+      "name": "Emo",
+      "description": "Amumu gains 25/40/55 Armor and Magic Resist if he starts combat with no adjacent allies."
+    },
+    "DA_BaronNashor19_UniqueTrait": {
+      "name": "One Monster Band",
+      "description": "Baron Nashor takes up 2 team slots and is unstoppable. \n\nAfter the first time Baron Nashor casts, he envelops the board in song, stealing 0.05/0.3/0.3 Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies."
+    },
+    "DA_DemonVision19": {
+      "name": "Rock",
+      "description": "The Infernal Idol grows stronger based on the star level of your Rock champions."
+    },
+    "DA_DrMundo19_UniqueTrait": {
+      "name": "Record Mogul",
+      "description": "Gain a Record Contract now and every 4 rounds. Contracted champions gain 5% Damage Amp and their kills grant Dr. Mundo 25 permanent Health. \n\nTotal Health: \nNext Contract: /4\n\nThe Record Contract is returned when the Recording Artist is sold or benched."
+    },
+    "DA_EDM19": {
+      "name": "EDM",
+      "description": ""
+    },
+    "DA_Garen19_UniqueTrait": {
+      "name": "Synthwave",
+      "description": "At 0.35 Health, gain Shield for 6 seconds equal to 0.5 of Healing and Shielding received this combat.\nShield Gained Last Combat:"
+    },
+    "DA_GlitterBomb19": {
+      "name": "Hyperpop",
+      "description": "Hyperpop champions gain Health and Attack Speed. After player combat, they generate /// Hype based on their star level + Hype per takedown.\n\nEach time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype!"
+    },
+    "DA_Gwen19_UniqueTrait": {
+      "name": "Melodic Heart",
+      "description": "For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist."
+    },
+    "DA_Heartsteel19": {
+      "name": "Heartsteel",
+      "description": "Sett: 75\nKayn: 7%\nEzreal: 10%\nK'Sante: 8\nAlune: 7%\nYone: 5%\nAphelios: 6%\nEmblem: 3%\nSona: 5% increased Healing/Shielding"
+    },
+    "DA_Heavenscale19": {
+      "name": "Gu Feng",
+      "description": "Gu Feng champions gain stats, scaling with your player level.\nStats: % , ,"
+    },
+    "DA_Illbeats19": {
+      "name": "Illbeats",
+      "description": "Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix.\nHealth: \nAttack Damage: \nAbility Power: \nGold Chance on Kill: \n(Total Gold: )"
+    },
+    "DA_IonicSpark19": {
+      "name": "Ionic Spark",
+      "description": "Fans cheer on Ionic Spark members with gifts every 4 seconds. Ionic Spark members gain Health.\nNext Delivery: player combats"
+    },
+    "DA_Janna19_UniqueTrait": {
+      "name": "Windblessed",
+      "description": "Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for 1.25/1.75/99 seconds."
+    },
+    "DA_Jazz19": {
+      "name": "Jazz",
+      "description": "For each active trait (except uniques), your team gains bonus Health and Damage Amp.\nHealth: \nDamage Amp:"
+    },
+    "DA_KDA19": {
+      "name": "K/DA",
+      "description": "K/DA champions release new songs based on their total star level. At combat start and after 8 seconds, they gain power for each of their songs."
+    },
+    "DA_Malzahar19_UniqueTrait": {
+      "name": "Composer",
+      "description": "Mystical Instruments can appear in your Shop. There is one of each rarity. \n\nFor each one you have, your team gains 3% Ability Power. Malzahar gains double.\n\nIf he has dealt 60000 damage and you have all 5 instruments, Malzahar writes his masterpiece, unlocking Baron Nashor.\nTeam Bonus: \nDamage Dealt:"
+    },
+    "DA_MissFortune19_UniqueTrait": {
+      "name": "8-Bit",
+      "description": "Keep score of your team's damage dealt, with Miss Fortune’s damage contributing triple. When you beat a high score, get a prize.\n\nCurrent Score: \n\nHigh Scores:"
+    },
+    "DA_Nidalee19_UniqueTrait": {
+      "name": "Mariachi",
+      "description": "When Nidalee casts her Ability while above 75% Health, she transforms into Cougar Form and casts Pounce Party. Otherwise, she casts Dance of Life. \n\nWhenever she drops below 50% Health, she leaps away and transforms back to Human form."
+    },
+    "DA_Nunu19_UniqueTrait": {
+      "name": "Disco",
+      "description": "Your team heals for 1% max Health per second. \n\nEnter Disco Fever after casting 6 times, granting your team 125% Attack Speed."
+    },
+    "DA_OceanSong19": {
+      "name": "Beach Pop",
+      "description": "Gain placeable instruments that empower adjacent allies. Empowered allies regenerate 0% Health every 0 seconds.\n\nEmpowered Beach Pop champions gain Attack Speed and also regenerate Mana every 0 seconds."
+    },
+    "DA_Pentakill19": {
+      "name": "Pentakill",
+      "description": "Pentakill members gain Attack Damage and Ability Power. \n\nThe first few enemies to drop below 0.1 Health are executed and summon an allied ghoul in their place."
+    },
+    "DA_Rakan19_UniqueTrait": {
+      "name": "Boy Band",
+      "description": "Rakan is accompanied by placeable clones that have of his max Health, deal damage, and copy his completed, Radiant, and Emblem items."
+    },
+    "DA_Rell19_UniqueTrait": {
+      "name": "Beat Master",
+      "description": "At 0.5 Health, Rell mounts up and fully heals over 1.5 seconds.\n\nWhile mounted, her max Mana is reduced by 45 and every 3rd attack deals //5 of her total Armor and Magic Resist as magic damage in a line."
+    },
+    "DA_RnB19": {
+      "name": "R&B",
+      "description": ""
+    },
+    "DA_Seraphine19_IndieTrait": {
+      "name": "Indie",
+      "description": "After combat, Seraphine attracts new followers, granting you a random champion. \n \nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward. \n\nAfter 3-starring 4 champions, she becomes a Superstar!\nNumber of 3-stars:"
+    },
+    "DA_Seraphine19_RisingStarTrait": {
+      "name": "Rising Star",
+      "description": "After combat, Seraphine attracts new followers, granting you a random champion. \n \nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward. \n\nAfter 3-starring 4 champions, she becomes a Superstar!\nNumber of 3-stars:"
+    },
+    "DA_Seraphine19_SuperstarTrait": {
+      "name": "Superstar",
+      "description": "After combat, Seraphine attracts new followers, granting you a random champion. \n \nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward. \n\nAfter 3-starring 4 champions, she becomes a Superstar!\nNumber of 3-stars:"
+    },
+    "DA_Sona19_UniqueTrait": {
+      "name": "Producer",
+      "description": "When Sona is fielded, choose a band to feature, gaining their trait.\n\nSona converts all bonus Attack Damage and Attack Speed into Ability Power."
+    },
+    "DA_Teemo19_UniqueTrait": {
+      "name": "Hype Man",
+      "description": ""
+    },
+    "DA_TrueDamage19": {
+      "name": "True Damage",
+      "description": "While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing.\n\nEvery 4 rounds, choose to convert Bling into rewards or Keep Rising."
+    },
+    "DA_TwistedFate19_UniqueTrait": {
+      "name": "Tango",
+      "description": "Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining 0.15 Attack Speed. Their damage 1% Burns and 33% Wounds enemies for 3 seconds.\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "DA_Virtuosos19": {
+      "name": "Classical",
+      "description": "Classical champions Captivate enemies in unique ways. They gain Damage Amp, increased by 0% every 6 seconds an enemy is Captivated."
+    },
+    "DA_Zeri19_UniqueTrait": {
+      "name": "Goth",
+      "description": "The first time your strongest Zeri damages an enemy each combat, vampiric bats steal 8% Attack Damage from them, bringing it back to her."
+    },
+    "DA_Arcanist19": {
+      "name": "Arcanist",
+      "description": "Your team gains Ability Power, Arcanists gain more."
+    },
+    "DA_Bodyguard19": {
+      "name": "Bodyguard",
+      "description": "While at least one Bodyguard is alive, your team gains 0 Armor and Magic Resist. Bodyguards gain more."
+    },
+    "DA_Choreographer19": {
+      "name": "Choreographer",
+      "description": "Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double."
+    },
+    "DA_Collab19": {
+      "name": "Collab",
+      "description": "Collab champions become inspired after taking or dealing damage 8 times, gaining Attack Damage and Ability Power.\n\nEvery 7 inspirations during player combat, gain copies of Collab champions. (/7)\nEach game a different set of champions gain the Collab trait!"
+    },
+    "DA_Encore19": {
+      "name": "Encore",
+      "description": "When Encore champions fire projectiles with their Abilities, they fire an extra one with reduced effectiveness."
+    },
+    "DA_Frontman19": {
+      "name": "Frontman",
+      "description": "Your team gains 100 Health. Frontmen gain more, which increases after the first time they cast."
+    },
+    "DA_Hitmaker19": {
+      "name": "Hitmaker",
+      "description": "Hitmakers gain 0% Attack Damage. The Hitmakers with the most items become Big Shots, gaining even more Attack Damage."
+    },
+    "DA_Juggernaut19": {
+      "name": "Juggernaut",
+      "description": "Juggernauts gain Durability, increasing based on their missing Health."
+    },
+    "DA_Manager19": {
+      "name": "Manager",
+      "description": "Gain a spotlight hex. The ally standing in it gains bonuses at combat start and every 5 seconds."
+    },
+    "DA_Mosher19": {
+      "name": "Slayer",
+      "description": "Slayers gain Attack Speed and Omnivamp, which increases up to 100%, based on their missing Health."
+    },
+    "DA_Prodigy19": {
+      "name": "Prodigy",
+      "description": "Your team gains 1 Mana Regen. Prodigies gain more."
+    },
+    "DA_Renegade19": {
+      "name": "Renegade",
+      "description": "Renegades gain Precision, Critical Strike Chance, and Critical Strike Damage."
+    },
+    "DA_Swiftstriker19": {
+      "name": "Swiftstriker",
+      "description": "Your team gains 0% Attack Speed. \n\nSwiftstrikers gain more every 0 seconds, up to 0 times."
+    },
+    "DA_Trickshot19": {
+      "name": "Trickshot",
+      "description": "Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage."
+    }
+  },
+  "items": {
+    "93686": {
+      "name": "Adaptive Helm",
+      "effect": "Gain an additional 15% Mana from all sources. The wearer gains an additional bonus based on their Role:\n\nTanks and Fighters: Gain Armor and Magic Resistance.\n\nOther Roles: Gain 10% Attack Damage and Ability Power."
+    },
+    "93687": {
+      "name": "Radiant Adaptive Helm",
+      "effect": "Gain an additional 30% Mana from all sources. The wearer gains an additional bonus based on their Role:\n\nTanks and Fighters: Gain 80 Armor and Magic Resistance.\n\nOther Roles: Gain 35% Attack Damage and Ability Power."
+    },
+    "93688": {
+      "name": "Archangel's Staff",
+      "effect": "Gain 20% Ability Power every 5 seconds in combat."
+    },
+    "93689": {
+      "name": "Radiant Archangel's Staff",
+      "effect": "Gain 40% Ability Power every 5 seconds in combat."
+    },
+    "93690": {
+      "name": "Aegis of Dawn",
+      "effect": "Every 2.5 seconds, steal 3 Armor from enemies within 1-hex and heal of the holder's Armor.\n\nIf Aegis of Dusk is also equipped, trigger this item's effect every 1.25 seconds instead.\n\nHealing increases based on Stage."
+    },
+    "93691": {
+      "name": "Aegis of Dusk",
+      "effect": "Every 2.5 seconds, steal 3 Magic Resist from enemies within 1-hex and deal 18% of the holder's Magic Resist as magic damage.\n\nIf Aegis of Dawn is also equipped, trigger this item's effect every 1.25 seconds instead.\n\nDamage increases based on Stage."
+    },
+    "93692": {
+      "name": "Blighting Jewel",
+      "effect": "Dealing magic damage reduces the target’s Magic Resist by 3. If their Magic Resist is 0, grant the holder 2 Mana instead. \n\nDamage over time effects can only trigger on each enemy once every 0.5 seconds."
+    },
+    "93693": {
+      "name": "Cappa Juice",
+      "effect": "The holder dons a Hat on each takedown. The holder gains 1% Attack Damage and Ability Power per Hat. On death lose 20% of all Hats.\n\nCurrent Hats:"
+    },
+    "93694": {
+      "name": "Dawncore",
+      "effect": "The holder's Abilities cost 10 less Mana to cast. Subsequent casts make the Ability cost 5% less, to a minimum of 15."
+    },
+    "93695": {
+      "name": "Death's Defiance",
+      "effect": "50% of the damage the holder receives is instead dealt over 4 seconds as non-lethal damage.\n\nUnique - only 1 per champion"
+    },
+    "93696": {
+      "name": "Eternal Pact",
+      "effect": "Once per combat, bind to the highest Max Health allied champion. If they die, gain 10 Mana regen and 40% Ability Power. \n\nWhen the ally uses their ability, gain 10 Mana. Every 6 seconds, shield the ally for 200% of the holder's Ability Power."
+    },
+    "93697": {
+      "name": "Fishbones",
+      "effect": "The holder's attacks target random enemies. Gain +2 Attack Range."
+    },
+    "93698": {
+      "name": "Forbidden Idol",
+      "effect": "Shields have 40% of their value converted to max Health instead."
+    },
+    "93699": {
+      "name": "Gambler's Blade",
+      "effect": "Grant 1% bonus Attack Speed per gold in your bank (up to 30 gold).\n\nEach attack has a 6% chance to drop 1 gold.\n\nGold generated this game: \n\nUnique - only 1 per champion"
+    },
+    "93700": {
+      "name": "Gold Collector",
+      "effect": "Attacks and Abilities execute enemies below 12% of their maximum Health. Executions on champions have a 33% chance to drop 1 gold.\n\nGold collected: \n\nUnique - only 1 per champion"
+    },
+    "93701": {
+      "name": "Hellfire Hatchet",
+      "effect": "Attacks deal 3% of the holder's max Health as bonus physical damage. For every 1% missing Health, gain 2% Attack Speed."
+    },
+    "93702": {
+      "name": "Horizon Focus",
+      "effect": "Stunning an enemy causes lightning to strike them, dealing 30% of their max Health as magic damage."
+    },
+    "93703": {
+      "name": "Hullcrusher",
+      "effect": "Combat Start: If there are no adjacent allies, gain 500 Health, 15% Attack Damage, and 15% Ability Power."
+    },
+    "93704": {
+      "name": "Infinity Force",
+      "effect": "Tons of EVERYTHING!"
+    },
+    "93705": {
+      "name": "Lich Bane",
+      "effect": "The holder’s first attack after each Ability cast deals bonus magic damage.\n\nDamage increases based on Stage."
+    },
+    "93706": {
+      "name": "Lightshield Crest",
+      "effect": "Every 3 seconds, Shield the lowest percent Health ally for 70% of the holder’s combined Armor and Magic Resist for 5 seconds.\n\nOn death, grant this Shield to all allies."
+    },
+    "93707": {
+      "name": "Luden's Tempest",
+      "effect": "100% of overkill damage plus 130 is dealt as magic damage to the two enemies nearest the target."
+    },
+    "93708": {
+      "name": "Manazane",
+      "effect": "After casting the first time in combat, gain 110 Mana over 5 seconds."
+    },
+    "93709": {
+      "name": "Mittens",
+      "effect": "Shrinks the holder, granting them increased movement speed and immunity to Slow, Burn, and Wound.\n\nSlow: Reduces Attack Speed.\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "93710": {
+      "name": "Mogul's Mail",
+      "effect": "Grants 1 Armor, 1 Magic Resist, and 3 Health when taking damage, stacking up to 35 times.\n\nAt full stacks, grant 1 gold and continue gaining 1 gold every 11 seconds.\n\nGold generated this game: \n\nUnique - only 1 per champion"
+    },
+    "93711": {
+      "name": "Flickerblades",
+      "effect": "Attacks grant 4% stacking Attack Speed. Every 3 attacks also grant 2% Attack Damage and 2% Ability Power."
+    },
+    "93712": {
+      "name": "Rapid Firecannon",
+      "effect": "Gain +1 Attack Range, increased by 1 whenever the holder kills an enemy."
+    },
+    "93713": {
+      "name": "Seeker's Armguard",
+      "effect": "Takedowns increase the holder’s Armor, Magic Resist, and Ability Power by 20."
+    },
+    "93714": {
+      "name": "Silvermere Dawn",
+      "effect": "Grants immunity to Stuns and the holder's attacks Stun the target for 0.8 seconds.\n\nThe holder’s Attack Speed is locked at 0.5."
+    },
+    "93715": {
+      "name": "Statikk Shiv",
+      "effect": "Every 3rd attack deals 15 + 35% of the holder's Ability Power as additional magic damage to 6 enemies."
+    },
+    "93716": {
+      "name": "Talisman of Ascension",
+      "effect": "After 22 seconds gain 100% max Health, 12 Mana Regen, and 120% Damage Amp for the rest of combat."
+    },
+    "93717": {
+      "name": "The Indomitable",
+      "effect": "The holder's Move Speed is drastically reduced.\n\nGain 15% max Health, become unstoppable, and pull the current target into melee range."
+    },
+    "93718": {
+      "name": "Titanic Hydra",
+      "effect": "Attacks deal 2% of the holder's max Health plus 4% of their Attack Damage as bonus physical damage to the target and adjacent enemies."
+    },
+    "93719": {
+      "name": "Void Gauntlet",
+      "effect": "Store 30% max Health plus 3% more every second. On death, unleash the stored Health as magic damage split between enemies within 4 hexes.\n\nUnique - only 1 per champion"
+    },
+    "93720": {
+      "name": "Wit's End",
+      "effect": "Attacks deal bonus magic damage.\nHeals the holder for 25% of all magic damage dealt.\n\nDamage increases based on Stage."
+    },
+    "93721": {
+      "name": "Zhonya's Paradox",
+      "effect": "Once per combat at 40% Health, become invulnerable, unstoppable, and untargetable for 3 seconds.\n\nUnique - only 1 per champion"
+    },
+    "93722": {
+      "name": "Bloodthirster",
+      "effect": "Once per combat at 50% Health, gain a 25% max Health Shield. After this effect triggers gain 15% Omnivamp for the rest of combat."
+    },
+    "93723": {
+      "name": "Radiant Bloodthirster",
+      "effect": "Once per combat at 50% Health, gain a 50% max Health Shield. After this effect triggers gain 30% Omnivamp for the rest of combat."
+    },
+    "93724": {
+      "name": "Blue Buff",
+      "effect": "Combat Start: Gain 10 Mana."
+    },
+    "93725": {
+      "name": "Radiant Blue Buff",
+      "effect": "Combat Start: Gain 20 Mana."
+    },
+    "93726": {
+      "name": "Bramble Vest",
+      "effect": "Gain 6% max Health.\n\nTake 0.95 reduced damage from attacks. When struck by any attack, deal 100 magic damage to all adjacent enemies.\n\nCooldown: 2 seconds"
+    },
+    "93727": {
+      "name": "Radiant Bramble Vest",
+      "effect": "Gain 12% max Health.\n\nTake 0.9 reduced damage from attacks. When struck by any attack, deal 200 magic damage to all adjacent enemies.\n\nCooldown: 2 seconds"
+    },
+    "93728": {
+      "name": "B.F. Sword",
+      "effect": "+10% Attack Damage"
+    },
+    "93729": {
+      "name": "Chain Vest",
+      "effect": "+20 Armor"
+    },
+    "93730": {
+      "name": "Frying Pan",
+      "effect": "...why else would it be here?"
+    },
+    "93731": {
+      "name": "Giant's Belt",
+      "effect": "+150 Health"
+    },
+    "93732": {
+      "name": "Needlessly Large Rod",
+      "effect": "+10% Ability Power"
+    },
+    "93733": {
+      "name": "Negatron Cloak",
+      "effect": "+20 Magic Resist"
+    },
+    "93734": {
+      "name": "Recurve Bow",
+      "effect": "+10% Attack Speed"
+    },
+    "93735": {
+      "name": "Sparring Gloves",
+      "effect": "+20% Critical Strike Chance"
+    },
+    "93736": {
+      "name": "Spatula",
+      "effect": "It must do something..."
+    },
+    "93737": {
+      "name": "Tear Of The Goddess",
+      "effect": "+1 Mana Regeneration"
+    },
+    "93743": {
+      "name": "Crownguard",
+      "effect": "Combat start: Gain a 20% max Health Shield for 8 seconds.\n\nAll healing and shielding applied to the holder is increased by 25%."
+    },
+    "93744": {
+      "name": "Prismatic Crownguard",
+      "effect": "Combat start: Gain a 30% max Health Shield for 8 seconds.\n\nAll healing and shielding applied to the holder is increased by 50%."
+    },
+    "93745": {
+      "name": "Deathblade",
+      "effect": "Gain 15% additional Attack Damage from all sources."
+    },
+    "93746": {
+      "name": "Radiant Deathblade",
+      "effect": "Gain 30% additional Attack Damage from all sources."
+    },
+    "93747": {
+      "name": "Dragon's Claw",
+      "effect": "Gain 6% max Health. Every 2 seconds, heal 3% max Health."
+    },
+    "93748": {
+      "name": "Radiant Dragon's Claw",
+      "effect": "Gain 28% max Health.\n\nEvery 2 seconds, heal 5% max Health."
+    },
+    "93749": {
+      "name": "Edge of Night",
+      "effect": "At 40% Health, briefly become untargetable, shed negative effects, and heal 15% missing health."
+    },
+    "93750": {
+      "name": "Radiant Edge of Night",
+      "effect": "At 40% Health, briefly become untargetable, shed negative effects, and heal all missing health."
+    },
+    "93751": {
+      "name": "Evenshroud",
+      "effect": "30% Sunder enemies within 2 hexes. Gain 15 Armor and Magic Resist for the first 15 seconds of combat.\n\nSunder: Reduce Armor"
+    },
+    "93752": {
+      "name": "Radiant Evenshroud",
+      "effect": "30% Sunder enemies within 3 hexes. Gain 50 Armor and Magic Resist for the first 20 seconds of combat.\n\nSunder: Reduce Armor"
+    },
+    "93753": {
+      "name": "Gargoyle Stoneplate",
+      "effect": "Gain 10 Armor and 10 Magic Resist for each enemy targeting the holder."
+    },
+    "93754": {
+      "name": "Radiant Gargoyle Stoneplate",
+      "effect": "Gain 20 Armor and 20 Magic Resist for each enemy targeting the holder."
+    },
+    "93755": {
+      "name": "Giant Slayer",
+      "effect": "Gain 15% additional Damage Amp against Tanks."
+    },
+    "93756": {
+      "name": "Radiant Giant Slayer",
+      "effect": "Gain 30% additional Damage Amp against Tanks."
+    },
+    "93757": {
+      "name": "Guinsoo's Rageblade",
+      "effect": "Gain 7% stacking Attack Speed every second."
+    },
+    "93758": {
+      "name": "Radiant Guinsoo's Rageblade",
+      "effect": "Gain 16% stacking Attack Speed every second."
+    },
+    "93759": {
+      "name": "Hand Of Justice",
+      "effect": "Gain 2 effects:\n• 18% Attack Damage and 18% Ability Power.\n• 12% Omnivamp.\n\nWhile above 50% health, double the Attack Damage and Ability Power. While below 50% Health, double the Omnivamp."
+    },
+    "93760": {
+      "name": "Radiant Hand of Justice",
+      "effect": "Gain 2 effects:\n• 35% Attack Damage and 35% Ability Power.\n• 25% Omnivamp.\n\nWhile above 50% health, double the Attack Damage and Ability Power. While below 50% Health, double the Omnivamp."
+    },
+    "93761": {
+      "name": "Hextech Gunblade",
+      "effect": "Heal the lowest percent Health ally for 20% of damage dealt.\n\nAlly Healing:"
+    },
+    "93762": {
+      "name": "Radiant Hextech Gunblade",
+      "effect": "Heal the lowest percent Health ally for 40% of damage dealt.\n\nAlly Healing:"
+    },
+    "93763": {
+      "name": "Infinity Edge",
+      "effect": "Gain Precision. \n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage."
+    },
+    "93764": {
+      "name": "Radiant Infinity Edge",
+      "effect": "Gain Precision. \n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage."
+    },
+    "93765": {
+      "name": "Ionic Spark",
+      "effect": "30% Shred enemies within 2 hexes. When enemies cast an Ability, deal magic damage equal to 150% of the Mana spent.\n\nShred: Reduce Magic Resist"
+    },
+    "93766": {
+      "name": "Radiant Ionic Spark",
+      "effect": "30% Shred enemies within 2 hexes. When enemies cast an Ability, deal magic damage equal to 300% of the Mana spent.\n\nShred: Reduce Magic Resist"
+    },
+    "93767": {
+      "name": "Jeweled Gauntlet",
+      "effect": "Gain Precision. \n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage."
+    },
+    "93768": {
+      "name": "Radiant Jeweled Gauntlet",
+      "effect": "Gain Precision. \n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage."
+    },
+    "93769": {
+      "name": "Kraken's Fury",
+      "effect": "Attacks grant 3.5% stacking Attack Damage, up to 15 attacks. After 15 attacks, gain 15% Attack Speed."
+    },
+    "93770": {
+      "name": "Radiant Kraken's Fury",
+      "effect": "Attacks grant 7% stacking Attack Damage, up to 15 attacks. After 15 attacks, gain 30% Attack Speed."
+    },
+    "93771": {
+      "name": "Last Whisper",
+      "effect": "Attacks and Ability damage 30% Sunders the target for 3 seconds. This effect does not stack.\n\nSunder: Reduce Armor"
+    },
+    "93772": {
+      "name": "Radiant Last Whisper",
+      "effect": "Attacks and Ability damage 30% Sunders the target for the rest of combat. This effect does not stack.\n\nSunder: Reduce Armor"
+    },
+    "93774": {
+      "name": "Radiant Lucky Item Chest",
+      "effect": "Use on a champion to open an armory of items especially suited for them.\n\nThese items are based on the champion's recommended items."
+    },
+    "93776": {
+      "name": "Morellonomicon",
+      "effect": "Attacks and Abilities deal 1% Burn and 33% Wound to enemies for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "93777": {
+      "name": "Radiant Morellonomicon",
+      "effect": "Attacks and Abilities deal 2% Burn and 33% Wound to enemies for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "93778": {
+      "name": "Nashor's Tooth",
+      "effect": "Attacks grant 2 bonus Mana, increased to if they critically strike."
+    },
+    "93779": {
+      "name": "Radiant Nashor's Tooth",
+      "effect": "Attacks grant 4 bonus Mana, increased to if they critically strike."
+    },
+    "93780": {
+      "name": "Protector's Vow",
+      "effect": "Combat Start: Gain 20 Mana.\n\nAt 40% Health, gain 15 Mana and a Shield equal to 20% max Health."
+    },
+    "93781": {
+      "name": "Radiant Protector's Vow",
+      "effect": "Combat Start: Gain 40 Mana.\n\nAt 40% Health, gain 30 Mana and a Shield equal to 50% max Health"
+    },
+    "93782": {
+      "name": "Quicksilver",
+      "effect": "Become Unstoppable for the first 18 seconds of combat. \n\nGain 3% stacking Attack Speed every second."
+    },
+    "93783": {
+      "name": "Radiant Quicksilver",
+      "effect": "Gain Unstoppable for the first 45 seconds of combat. \n\nGain 6% stacking Attack Speed every second."
+    },
+    "93784": {
+      "name": "Rabadon's Deathcap",
+      "effect": "Gain 15% additional Ability Power from all sources."
+    },
+    "93785": {
+      "name": "Radiant Rabadon's Deathcap",
+      "effect": "Gain 30% additional Ability Power from all sources."
+    },
+    "93786": {
+      "name": "Red Buff",
+      "effect": "Attacks and Abilities 1% Burn and 33% Wound enemies for 5 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "93787": {
+      "name": "Radiant Red Buff",
+      "effect": "Attacks and Abilities 2% Burn and 33% Wound enemies for 5 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "93790": {
+      "name": "Spear of Shojin",
+      "effect": "Attacks grant 5 bonus Mana."
+    },
+    "93791": {
+      "name": "Radiant Spear of Shojin",
+      "effect": "Attacks grant 10 bonus Mana."
+    },
+    "93792": {
+      "name": "Spirit Visage",
+      "effect": "Regenerate 2% of missing Health each second."
+    },
+    "93793": {
+      "name": "Radiant Spirit Visage",
+      "effect": "Regenerate 4% of missing Health each second."
+    },
+    "93794": {
+      "name": "Steadfast Heart",
+      "effect": "Gain 5% Durability. While above 50% Health, instead gain 15% Durability."
+    },
+    "93795": {
+      "name": "Radiant Steadfast Heart",
+      "effect": "Gain 10% Durability. While above 50% Health, instead gain 30% Durability."
+    },
+    "93796": {
+      "name": "Sterak's Gage",
+      "effect": "At 60% Health, gain a Shield equal to 40% of the wearer's maximum Health that rapidly decays over 4 seconds."
+    },
+    "93797": {
+      "name": "Radiant Sterak's Gage",
+      "effect": "At 60% Health, gain a Shield equal to 80% of the wearer's maximum Health that rapidly decays over 6 seconds."
+    },
+    "93798": {
+      "name": "Striker's Flail",
+      "effect": "Critical Strikes grant 5% Damage Amp for 5 seconds, stacking up to 4 times."
+    },
+    "93799": {
+      "name": "Radiant Striker's Flail",
+      "effect": "Critical Strikes grant 10% Damage Amp for 5 seconds, stacking up to 4 times."
+    },
+    "93800": {
+      "name": "Sunfire Cape",
+      "effect": "Gain 8% max Health.\n\nEvery 2 seconds, deal 1% Burn and 33% Wound to an enemy within 2 hexes for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "93801": {
+      "name": "Radiant Sunfire Cape",
+      "effect": "Gain 16% max Health.\n\nEvery 2 seconds, deal 2% Burn and 33% Wound to an enemy within 2 hexes for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received."
+    },
+    "93802": {
+      "name": "Tactician's Cape",
+      "effect": "Your team gains +1 maximum team size.\n\n10% chance to drop 1 gold after 10 seconds of combat.\n\n...and a bit of Luck."
+    },
+    "93803": {
+      "name": "Tacticians Crown",
+      "effect": "Your team gains +1 maximum team size.\n\n10% chance to drop 1 gold when you win combat.\n\n...the Heart of a hero..."
+    },
+    "93804": {
+      "name": "Tacticians Shield",
+      "effect": "Your team gains +1 maximum team size.\n\n10% chance to drop 1 gold when the holder dies.\n\nImbued with a Philosopher's wisdom..."
+    },
+    "93805": {
+      "name": "Thief's Gloves",
+      "effect": "Each round: Equip 2 random items\n\n[Consumes 3 item slots.]"
+    },
+    "93806": {
+      "name": "Radiant Thief's Gloves",
+      "effect": "Each round: Equip 2 random Radiant items\n\n[Consumes 3 item slots.]"
+    },
+    "93807": {
+      "name": "Titan's Resolve",
+      "effect": "Gain 2% Attack Damage and Ability Power when attacking or taking damage, stacking up to 25 times.\n\nAt full stacks, gain 15% max Health and become Unstoppable."
+    },
+    "93808": {
+      "name": "Radiant Titan's Resolve",
+      "effect": "Gain 4% Attack Damage and Ability Power when attacking or taking damage, stacking up to 25 times.\n\nAt full stacks, gain 30% max Health and become Unstoppable."
+    },
+    "93809": {
+      "name": "Void Staff",
+      "effect": "Attacks and Ability damage 30% Shred the target for 5 seconds. This effect does not stack.\n\nShred: Reduce Magic Resist"
+    },
+    "93810": {
+      "name": "Radiant Void Staff",
+      "effect": "Attacks and Ability damage 30% Shred the target for the rest of combat. This effect does not stack.\n\nShred: Reduce Magic Resist"
+    },
+    "93811": {
+      "name": "Warmog's Armor",
+      "effect": "Gain 18% max Health."
+    },
+    "93812": {
+      "name": "Radiant Warmog's Armor",
+      "effect": "Gain 36% max Health."
+    },
+    "93814": {
+      "name": "Arcanist Emblem",
+      "effect": "The holder gains the Arcanist trait.\n\nGain 10 Mana on kill."
+    },
+    "93815": {
+      "name": "Bodyguard Emblem",
+      "effect": "The holder gains the Bodyguard trait.\n\nGain Attack Damage equal to 20% of total Armor and Ability Power equal to 20% of total Magic Resist."
+    },
+    "93816": {
+      "name": "Choreographer Emblem",
+      "effect": "The holder gains the Choreographer trait and an additional bonus based on if they're placed in the front 2 rows or back 2 rows.\n\nFront: 25% increased healing and shielding.\n\nBack: 20% Attack Speed and additional movement speed.\n\nElusive - Cannot be crafted."
+    },
+    "93817": {
+      "name": "Rock Emblem",
+      "effect": "The holder gains the Rock trait."
+    },
+    "93818": {
+      "name": "Frontman Emblem",
+      "effect": "The holder gains the Frontman trait. \n\nEvery 5 seconds, the next attack deals 12% of the holder's max Health as magic damage."
+    },
+    "93819": {
+      "name": "Hyperpop Emblem",
+      "effect": "The holder gains the Hyperpop trait.\n\nElusive - Cannot be crafted."
+    },
+    "93820": {
+      "name": "Heartsteel Emblem",
+      "effect": "The holder gains the Heartsteel trait.\n\nBias Effect: Gain 125% of every Heartsteel bonus."
+    },
+    "93824": {
+      "name": "Hitmaker Emblem",
+      "effect": "The holder gains the Hitmaker trait.\n\nBecome an additional Big Shot."
+    },
+    "93825": {
+      "name": "IllBeats Emblem",
+      "effect": "The holder gains the IllBeats trait."
+    },
+    "93826": {
+      "name": "Ionic Spark Emblem",
+      "effect": "The holder gains the Ionic Spark trait."
+    },
+    "93839": {
+      "name": "Jazz Emblem",
+      "effect": "The holder gains the Jazz trait.\n\nElusive - Cannot be crafted."
+    },
+    "93840": {
+      "name": "Juggernaut Emblem",
+      "effect": "The holder gains the Juggernaut trait and becomes unstoppable. \n\nThey also gain 5% Damage Amp per 1,000 max Health.\n\nElusive - Cannot be crafted."
+    },
+    "93841": {
+      "name": "K/DA Emblem",
+      "effect": "The holder gains the K/DA trait."
+    },
+    "93843": {
+      "name": "Manager Emblem",
+      "effect": "The holder gains the Manager trait.\n\nOn cast, grant the ally in the Spotlight Hex 20% of Mana spent.\n\nElusive - Cannot be crafted."
+    },
+    "93844": {
+      "name": "Slayer Emblem",
+      "effect": "The holder gains the Slayer trait.\n\nDeal up to 40% more damage to enemies based on their missing Health."
+    },
+    "93845": {
+      "name": "Beach Pop Emblem",
+      "effect": "The holder gains the Beach Pop trait."
+    },
+    "93846": {
+      "name": "Pentakill Emblem",
+      "effect": "The holder gains the Pentakill trait."
+    },
+    "93848": {
+      "name": "Prodigy Emblem",
+      "effect": "The holder gains the Prodigy trait.\n\nOn cast, gain 1% max Health for every 10 Mana spent."
+    },
+    "93849": {
+      "name": "Renegade Emblem",
+      "effect": "The holder gains the Renegade trait.\n\nCritical Strikes have a 50% chance to deal 40% bonus Critical Strike Damage."
+    },
+    "93850": {
+      "name": "Swiftstriker Emblem",
+      "effect": "The holder gains the Swiftstriker trait.\n\nAttacks deal bonus true damage.\n\nDamage increases based on Stage."
+    },
+    "93851": {
+      "name": "True Damage Emblem",
+      "effect": "The holder gains the True Damage trait.\n\nElusive - Cannot be crafted."
+    },
+    "93853": {
+      "name": "Classical Emblem",
+      "effect": "The holder gains the Classical trait. Enemies hit by their Ability are Captivated for 3 seconds.\n\nCaptivated enemies grant bonuses to Classical champions."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+name: Release Fast Smeech
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      release_draft:
+        description: "Publish release as draft"
+        type: boolean
+        default: true
+
+jobs:
+  publish-tauri:
+    name: Build (${{ matrix.name }})
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: macOS Apple Silicon (ARM64)
+            platform: macos-latest
+            rust_target: aarch64-apple-darwin
+            args: "--target aarch64-apple-darwin"
+
+          - name: macOS Intel (x64)
+            platform: macos-latest
+            rust_target: x86_64-apple-darwin
+            args: "--target x86_64-apple-darwin"
+
+          - name: Windows x64
+            platform: windows-latest
+            rust_target: x86_64-pc-windows-msvc
+            args: "--target x86_64-pc-windows-msvc"
+
+          # Native Windows ARM64 runner (GitHub-hosted ARM64 runner)
+          - name: Windows ARM64
+            platform: windows-11-arm
+            rust_target: aarch64-pc-windows-msvc
+            args: "--target aarch64-pc-windows-msvc"
+
+    runs-on: ${{ matrix.platform }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rust_target }}
+
+      - name: Rust cache
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+
+      - name: Install frontend dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Tauri app & publish GitHub Release
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tagName: v__VERSION__
+          releaseName: "Fast Smeech v__VERSION__"
+          releaseBody: |
+            ## Fast Smeech v__VERSION__
+
+            Cross-platform builds for **TFT Set 19: Prismatic Tour** Team Builder & Smeech Unlock Solver.
+
+            ### Downloads
+            - **macOS (Apple Silicon / M1-M4)**: `*_aarch64.dmg`
+            - **macOS (Intel x64)**: `*_x64.dmg`
+            - **Windows (x64)**: `*_x64-setup.exe` / `*_x64_en-US.msi`
+            - **Windows (ARM64)**: `*_arm64-setup.exe` / `*_arm64_en-US.msi`
+          releaseDraft: ${{ github.event_name != 'workflow_dispatch' || inputs.release_draft }}
+          prerelease: false
+          args: ${{ matrix.args }}
