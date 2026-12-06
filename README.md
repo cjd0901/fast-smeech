@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/TFT-Set%2019%20Prismatic%20Tour-C89B3C" alt="TFT Set 19" />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" /></a>
 </p>
 
 ---
@@ -130,6 +131,10 @@ This repository includes [`.github/workflows/release.yml`](./.github/workflows/r
 3. Or trigger **Actions → Release Fast Smeech → Run workflow** manually (`workflow_dispatch`) and choose whether to publish as a draft release.
 
 > **Note**: `windows-11-arm` uses GitHub's native Windows ARM64 runner (available on public repositories and eligible GitHub Team/Enterprise plans). For signed macOS/Windows distributions, configure Apple notarization or Windows code-signing secrets in your repository settings.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
 
 ## Disclaimer
 

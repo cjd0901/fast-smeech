@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/云顶之弈-S19%20棱彩音乐盛典-C89B3C" alt="TFT S19" />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" /></a>
 </p>
 
 ---
@@ -130,6 +131,10 @@ pnpm tauri build
 3. 也可在 GitHub 仓库的 **Actions → Release Fast Smeech → Run workflow** 中手动触发构建，并自由勾选是否发布为草稿（Draft）。
 
 > **说明**：`windows-11-arm` 使用 GitHub 官方托管的 Windows ARM64 Runner（公开仓库及支持的 Team / Enterprise 计划可直接使用）。如需对 macOS 公证或 Windows 安装包进行代码签名，可在仓库 Secrets 中配置对应签名凭据。
+
+## 开源协议
+
+本项目基于 [MIT License](./LICENSE) 开源。
 
 ## 免责声明
 
