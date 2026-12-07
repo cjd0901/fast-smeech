@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/cjd0901/fast-smeech/releases/latest"><img src="https://img.shields.io/github/v/release/cjd0901/fast-smeech?label=Download&color=24C8DB" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Tauri-v2-24C8DB?logo=tauri&logoColor=white" alt="Tauri v2" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
@@ -26,11 +27,26 @@
 
 **Fast Smeech** is a fast, local-first desktop companion built with **Tauri v2 + React 19 + TypeScript** for **Teamfight Tactics Set 19: Prismatic Tour**. All 94 playable champions, 49 traits, 140 items/emblems, official unlock quests, and local icons are bundled offline for instant search, board planning, and real-time **Smeech (9+ non-unique traits at Level 9)** route solving.
 
+## Download
+
+Get the latest prebuilt desktop installer from [**GitHub Releases (Latest)**](https://github.com/cjd0901/fast-smeech/releases/latest) (or browse [all versions](https://github.com/cjd0901/fast-smeech/releases)):
+
+| Platform | Architecture | Installer File | Download |
+| --- | --- | --- | --- |
+| **macOS** | Apple Silicon (M1–M4 / ARM64) | `*_aarch64.dmg` | [Download Latest](https://github.com/cjd0901/fast-smeech/releases/latest) |
+| **macOS** | Intel (x64) | `*_x64.dmg` | [Download Latest](https://github.com/cjd0901/fast-smeech/releases/latest) |
+| **Windows** | x64 (64-bit) | `*_x64-setup.exe` / `*_x64_en-US.msi` | [Download Latest](https://github.com/cjd0901/fast-smeech/releases/latest) |
+| **Windows** | ARM64 | `*_arm64-setup.exe` / `*_arm64_en-US.msi` | [Download Latest](https://github.com/cjd0901/fast-smeech/releases/latest) |
+
+> **First-launch note (unsigned community builds)**:
+> - **Windows**: If SmartScreen prompts *"Windows protected your PC"*, click **More info → Run anyway**.
+> - **macOS**: If Gatekeeper blocks opening an unsigned app, run `xattr -cr /Applications/fast-smeech.app` in Terminal and reopen it.
+
 ## Core Features
 
 ### ⚡ Smeech Unlock Solver & Dynamic Match Collab
 Configure your current match's randomized **Collab** champions by clicking portraits, pasting text, or uploading a `.txt` / `.json` / `.csv` list. The built-in beam-search solver computes optimal Level 9 compositions that activate **≥ 9 non-unique traits** to unlock **Smeech**:
-- Sort plans by **Easiest to Build** (lowest gold & 5-cost count), **Most Traits**, or **Most Collab**.
+- Sort plans by **Cheapest** (lowest gold & 0 five-cost priority), **High Cap** (5-cost / 4-cost late-game carries), **Most Traits**, or **Most Collab**.
 - Optional **Lock current board units**, **Allow unlockable units**, and **Trait Emblems** support.
 - **One-click deploy** directly onto the hex board.
 - Selected match **Collab** heroes dynamically sync across the external Champion Pool, trait filters, unit cards, and detail drawer.

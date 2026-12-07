@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/cjd0901/fast-smeech/releases/latest"><img src="https://img.shields.io/github/v/release/cjd0901/fast-smeech?label=最新版本下载&color=24C8DB" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Tauri-v2-24C8DB?logo=tauri&logoColor=white" alt="Tauri v2" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
@@ -26,11 +27,26 @@
 
 **Fast Smeech** 是一款基于 **Tauri v2 + React 19 + TypeScript** 构建的轻量级离线桌面应用，专为 **云顶之弈 S19「棱彩音乐盛典」** 打造。内置全部 94 位可上阵弈子、49 个羁绊、140 件装备与转职纹章、32 个官方解锁任务以及全套本地图标资源，助你秒级完成阵容构筑与 **9 级 9 非单人羁绊解锁史密奇** 路线求解。
 
+## 下载安装
+
+前往 [**GitHub Releases（最新版）**](https://github.com/cjd0901/fast-smeech/releases/latest) 直接下载对应平台的安装包（或查看 [历史版本](https://github.com/cjd0901/fast-smeech/releases)）：
+
+| 平台 | 架构 | 安装包文件 | 下载入口 |
+| --- | --- | --- | --- |
+| **macOS** | Apple Silicon（M1–M4 / ARM64） | `*_aarch64.dmg` | [前往下载最新版](https://github.com/cjd0901/fast-smeech/releases/latest) |
+| **macOS** | Intel（x64） | `*_x64.dmg` | [前往下载最新版](https://github.com/cjd0901/fast-smeech/releases/latest) |
+| **Windows** | x64（64 位） | `*_x64-setup.exe` / `*_x64_en-US.msi` | [前往下载最新版](https://github.com/cjd0901/fast-smeech/releases/latest) |
+| **Windows** | ARM64 | `*_arm64-setup.exe` / `*_arm64_en-US.msi` | [前往下载最新版](https://github.com/cjd0901/fast-smeech/releases/latest) |
+
+> **首次打开说明（社区开源未签名构建）**：
+> - **Windows**：如弹出“Windows 已保护你的电脑”提示，点击 **「更多信息」→「仍要运行」** 即可正常安装。
+> - **macOS**：如提示“无法验证开发者 / 已损坏”，在终端执行 `xattr -cr /Applications/fast-smeech.app` 后即可正常打开。
+
 ## 核心功能
 
 ### ⚡ 史密奇解锁求解器 & 当局【合奏】动态同步
 支持点选头像、文本粘贴或上传 `.txt` / `.json` / `.csv` 文件快速录入当局随机刷新的 **【合奏】** 英雄，内置束搜索算法自动求解可在 9 级激活 **≥ 9 个非单人羁绊** 解锁 **史密奇** 的最优阵容：
-- 支持按 **最易成型**（总费最低 / 0 五费优先）、**最多羁绊**、**优先合奏** 排序。
+- 支持按 **最易成型**（总费最低 / 0 五费优先）、**高上限**（优先推荐含 5 费 / 4 费高战力阵容）、**最多羁绊**、**优先合奏** 排序。
 - 支持 **保留棋盘已有弈子**、**允许含解锁卡**、自定义 **转职纹章** 参与求解。
 - 支持方案 **一键上阵** 至六边形棋盘。
 - 录入当局 **【合奏】** 英雄后，外部英雄池卡片、羁绊筛选栏、英雄详情抽屉与羁绊总览同步动态更新金色 `合奏 · 当局` 标签。
