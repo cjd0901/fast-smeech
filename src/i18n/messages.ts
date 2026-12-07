@@ -168,10 +168,14 @@ export interface Messages {
   emblemToggleLabel: string;
   smeechStep2: string;
   solutionsCount: (n: number) => string;
+  refreshSolutionsBtn: (page: number, total: number) => string;
+  refreshSolutionsTip: string;
   sortEasiest: string;
   sortHighCap: string;
   sortMostTraits: string;
   sortMostCollab: string;
+  sortMostJazz: string;
+  sortMostMosher: string;
   smeechNoSolution1: string;
   smeechNoSolution2: string;
   nonUniqueTraitsBadge: (n: number) => string;
@@ -388,10 +392,14 @@ export const MESSAGES: Record<Locale, Messages> = {
     emblemToggleLabel: "转职纹章",
     smeechStep2: "2. 可解锁史密奇的阵容",
     solutionsCount: (n) => `${n} 套方案`,
+    refreshSolutionsBtn: (p, total) => `↻ 刷新 ${p}/${total}`,
+    refreshSolutionsTip: "切换查看下一批 20 套解锁方案",
     sortEasiest: "最易成型",
     sortHighCap: "高上限",
     sortMostTraits: "最多羁绊",
     sortMostCollab: "优先合奏",
+    sortMostJazz: "优先爵士乐",
+    sortMostMosher: "优先舞者",
     smeechNoSolution1: "当前限定条件下未找到 ≥ 9 非单人羁绊的 9 人口组合。",
     smeechNoSolution2: "建议取消「保留棋盘已有弈子」、增加合奏英雄或勾选已有转职纹章重试。",
     nonUniqueTraitsBadge: (n) => `${n} 非单人羁绊`,
@@ -610,10 +618,14 @@ export const MESSAGES: Record<Locale, Messages> = {
     emblemToggleLabel: "轉職紋章",
     smeechStep2: "2. 可解鎖斯米奇的陣容",
     solutionsCount: (n) => `${n} 套方案`,
+    refreshSolutionsBtn: (p, total) => `↻ 刷新 ${p}/${total}`,
+    refreshSolutionsTip: "切換檢視下一批 20 套解鎖方案",
     sortEasiest: "最易成型",
     sortHighCap: "高上限",
     sortMostTraits: "最多特性",
     sortMostCollab: "優先合作",
+    sortMostJazz: "優先爵士樂",
+    sortMostMosher: "優先殺戮者",
     smeechNoSolution1: "目前限定條件下找不到 ≥ 9 項非唯一特性的 9 人口組合。",
     smeechNoSolution2: "建議取消「保留棋盤現有英雄」、增加合作英雄或勾選現有紋章再試。",
     nonUniqueTraitsBadge: (n) => `${n} 非唯一特性`,
@@ -841,10 +853,14 @@ export const MESSAGES: Record<Locale, Messages> = {
     emblemToggleLabel: "Emblems",
     smeechStep2: "2. Smeech Unlock Solutions",
     solutionsCount: (n) => `${n} plans`,
+    refreshSolutionsBtn: (p, total) => `↻ Refresh ${p}/${total}`,
+    refreshSolutionsTip: "Cycle to the next batch of 20 solutions",
     sortEasiest: "Cheapest",
     sortHighCap: "High Cap",
     sortMostTraits: "Most Traits",
     sortMostCollab: "Most Collab",
+    sortMostJazz: "Jazz First",
+    sortMostMosher: "Slayer First",
     smeechNoSolution1:
       "No 9-slot board reaching ≥ 9 non-unique traits was found under the current constraints.",
     smeechNoSolution2:

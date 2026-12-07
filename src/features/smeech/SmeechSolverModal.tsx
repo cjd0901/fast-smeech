@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { COST_META, S19_CHAMPIONS } from "../../data/s19";
 import { S19_ITEMS } from "../../data/s19-items";
 import { S19_IDS } from "../../domain/rules";
@@ -29,6 +29,8 @@ interface SmeechSolverModalProps {
 }
 
 const PICKER_COSTS = [1, 2, 3, 4, 5] as const;
+const SOLUTIONS_PAGE_SIZE = 20;
+const SOLUTIONS_MAX_POOL = 120;
 
 export function SmeechSolverModal({
   open,
@@ -46,6 +48,8 @@ export function SmeechSolverModal({
   const [emblemTraitIds, setEmblemTraitIds] = useState<string[]>([]);
   const [showEmblems, setShowEmblems] = useState(false);
   const [sortBy, setSortBy] = useState<SmeechSortMode>("easiest");
+  const [page, setPage] = useState(0);
+  const resultsScrollRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     if (!open) return;
@@ -95,7 +99,7 @@ export function SmeechSolverModal({
     return currentBoardUnits;
   }, [keepBoardUnits, currentBoardUnits]);
 
-  const solutions = useMemo(() => {
+  const allSolutions = useMemo(() => {
     if (!open) return [];
     return solveSmeechComps({
       collabIds: collabChampIds,
@@ -103,7 +107,7 @@ export function SmeechSolverModal({
       emblemTraitIds,
       allowUnlockables,
       sortBy,
-      maxResults: 12,
+      maxResults: SOLUTIONS_MAX_POOL,
     });
   }, [
     open,
@@ -113,6 +117,31 @@ export function SmeechSolverModal({
     allowUnlockables,
     sortBy,
   ]);
+
+  useEffect(() => {
+    setPage(0);
+    if (resultsScrollRef.current) {
+      resultsScrollRef.current.scrollTop = 0;
+    }
+  }, [allSolutions]);
+
+  const totalPages = Math.ceil(allSolutions.length / SOLUTIONS_PAGE_SIZE);
+  const currentPage = totalPages > 0 ? page % totalPages : 0;
+  const pageOffset = currentPage * SOLUTIONS_PAGE_SIZE;
+  const solutions = useMemo(
+    () =>
+      allSolutions.slice(pageOffset, pageOffset + SOLUTIONS_PAGE_SIZE),
+    [allSolutions, pageOffset],
+  );
+  const canRefresh = allSolutions.length > SOLUTIONS_PAGE_SIZE;
+
+  const handleRefreshBatch = () => {
+    if (!canRefresh) return;
+    setPage((prev) => (prev + 1) % totalPages);
+    if (resultsScrollRef.current) {
+      resultsScrollRef.current.scrollTop = 0;
+    }
+  };
 
   if (!open) return null;
 
@@ -348,12 +377,24 @@ export function SmeechSolverModal({
 
           <section className="smeech-right-pane">
             <div className="smeech-results-head">
-              <h3>
-                {t.smeechStep2}
-                <span className="smeech-count-pill is-gold">
-                  {t.solutionsCount(solutions.length)}
-                </span>
-              </h3>
+              <div className="smeech-results-title-row">
+                <h3>
+                  {t.smeechStep2}
+                  <span className="smeech-count-pill is-gold">
+                    {t.solutionsCount(allSolutions.length)}
+                  </span>
+                </h3>
+                {canRefresh && (
+                  <button
+                    type="button"
+                    className="btn-smeech-refresh"
+                    onClick={handleRefreshBatch}
+                    title={t.refreshSolutionsTip}
+                  >
+                    {t.refreshSolutionsBtn(currentPage + 1, totalPages)}
+                  </button>
+                )}
+              </div>
 
               <div className="segmented-ctrl" role="group">
                 <button
@@ -384,10 +425,24 @@ export function SmeechSolverModal({
                 >
                   {t.sortMostCollab}
                 </button>
+                <button
+                  type="button"
+                  className={`seg-btn${sortBy === "most-jazz" ? " is-active" : ""}`}
+                  onClick={() => setSortBy("most-jazz")}
+                >
+                  {t.sortMostJazz}
+                </button>
+                <button
+                  type="button"
+                  className={`seg-btn${sortBy === "most-mosher" ? " is-active" : ""}`}
+                  onClick={() => setSortBy("most-mosher")}
+                >
+                  {t.sortMostMosher}
+                </button>
               </div>
             </div>
 
-            <div className="smeech-results-scroll">
+            <div className="smeech-results-scroll" ref={resultsScrollRef}>
               {solutions.length === 0 ? (
                 <div className="modal-empty">
                   {t.smeechNoSolution1}
@@ -395,11 +450,14 @@ export function SmeechSolverModal({
                   {t.smeechNoSolution2}
                 </div>
               ) : (
-                solutions.map((sol, idx) => (
-                  <article key={sol.id} className="smeech-sol-card">
-                    <div className="smeech-sol-top">
-                      <div className="smeech-sol-badges">
-                        <span className="sol-rank">#{idx + 1}</span>
+                <>
+                  {solutions.map((sol, idx) => (
+                    <article key={sol.id} className="smeech-sol-card">
+                      <div className="smeech-sol-top">
+                        <div className="smeech-sol-badges">
+                          <span className="sol-rank">
+                            #{pageOffset + idx + 1}
+                          </span>
                         <span className="sol-trait-badge">
                           {t.nonUniqueTraitsBadge(sol.activeTraitCount)}
                         </span>
@@ -465,24 +523,40 @@ export function SmeechSolverModal({
                       })}
                     </div>
 
-                    <div className="smeech-sol-traits">
-                      {sol.activeTraits.map(({ trait, count }) => {
-                        const locTrait = getTraitText(trait, locale);
-                        return (
-                          <span
-                            key={trait.id}
-                            className={`sol-trait-chip${trait.id === S19_IDS.COLLAB_TRAIT ? " is-collab" : ""}`}
-                          >
-                            <img src={trait.icon} alt={locTrait.name} />
-                            <span>
-                              {count} {locTrait.name}
+                      <div className="smeech-sol-traits">
+                        {sol.activeTraits.map(({ trait, count }) => {
+                          const locTrait = getTraitText(trait, locale);
+                          const isHighlight =
+                            trait.id === S19_IDS.COLLAB_TRAIT ||
+                            (sortBy === "most-jazz" &&
+                              trait.id === S19_IDS.JAZZ_TRAIT) ||
+                            (sortBy === "most-mosher" &&
+                              trait.id === S19_IDS.MOSHER_TRAIT);
+                          return (
+                            <span
+                              key={trait.id}
+                              className={`sol-trait-chip${isHighlight ? " is-collab" : ""}`}
+                            >
+                              <img src={trait.icon} alt={locTrait.name} />
+                              <span>
+                                {count} {locTrait.name}
+                              </span>
                             </span>
-                          </span>
-                        );
-                      })}
-                    </div>
-                  </article>
-                ))
+                          );
+                        })}
+                      </div>
+                    </article>
+                  ))}
+                  {canRefresh && (
+                    <button
+                      type="button"
+                      className="btn-smeech-refresh-footer"
+                      onClick={handleRefreshBatch}
+                    >
+                      {t.refreshSolutionsBtn(currentPage + 1, totalPages)}
+                    </button>
+                  )}
+                </>
               )}
             </div>
           </section>

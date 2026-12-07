@@ -20,6 +20,8 @@ export const MAX_LEVEL = 10;
 export const S19_IDS = {
   KDA_TRAIT: "DA_KDA19",
   COLLAB_TRAIT: "DA_Collab19",
+  JAZZ_TRAIT: "DA_Jazz19",
+  MOSHER_TRAIT: "DA_Mosher19",
   BARON: "DA_BaronNashor19",
   SONA: "DA_Sona19",
   SMEECH: "DA_Smeech19",

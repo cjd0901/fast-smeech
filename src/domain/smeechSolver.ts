@@ -10,7 +10,13 @@ import {
 export const SMEECH_TARGET_LEVEL = 9;
 export const SMEECH_MIN_TRAITS = 9;
 
-export type SmeechSortMode = "easiest" | "high-cap" | "most-traits" | "most-collab";
+export type SmeechSortMode =
+  | "easiest"
+  | "high-cap"
+  | "most-traits"
+  | "most-collab"
+  | "most-jazz"
+  | "most-mosher";
 
 export interface SmeechSolverOptions {
   collabIds: string[];
@@ -34,7 +40,11 @@ export interface SmeechSolution {
   totalCost: number;
   fiveCostCount: number;
   fourCostCount: number;
+  oneCostCount: number;
+  twoCostCount: number;
   collabUsedCount: number;
+  jazzCount: number;
+  mosherCount: number;
   emblemTraitIds: string[];
 }
 
@@ -59,9 +69,22 @@ interface SearchState {
   costSum: number;
   fiveCosts: number;
   fourCosts: number;
+  threeCosts: number;
+  oneCosts: number;
+  twoCosts: number;
   collabCount: number;
   score: number;
   key: string;
+}
+
+const EASIEST_MAX_ONE_COSTS = 3;
+const EASIEST_MAX_TWO_COSTS = 3;
+const EASIEST_MAX_THREE_COSTS = 3;
+
+function getLowCostPenalty(count: number): number {
+  if (count >= 1 && count <= 2) return 0;
+  if (count === 0) return 1;
+  return 3;
 }
 
 /**
@@ -78,7 +101,7 @@ export function solveSmeechComps(
     emblemTraitIds = [],
     allowUnlockables = false,
     sortBy = "easiest",
-    maxResults = 12,
+    maxResults = 20,
   } = options;
 
   const collabSet = new Set(collabIds);
@@ -119,6 +142,8 @@ export function solveSmeechComps(
   }
 
   const kdaIdx = TRAIT_INDEX.get(S19_IDS.KDA_TRAIT);
+  const jazzIdx = TRAIT_INDEX.get(S19_IDS.JAZZ_TRAIT);
+  const mosherIdx = TRAIT_INDEX.get(S19_IDS.MOSHER_TRAIT);
   const initialSelected: CandidateEntry[] = [];
   const initCounts = new Int8Array(baseCounts);
   let usedLockedSlots = 0;
@@ -151,13 +176,27 @@ export function solveSmeechComps(
   }
 
   const remainingDepth = Math.max(0, SMEECH_TARGET_LEVEL - usedLockedSlots);
-  const BEAM_WIDTH = sortBy === "high-cap" ? 260 : 200;
+  const BEAM_WIDTH = 300;
+  const lockedOneCosts = initialSelected.filter(
+    (p) => p.champ.cost === 1,
+  ).length;
+  const lockedTwoCosts = initialSelected.filter(
+    (p) => p.champ.cost === 2,
+  ).length;
+  const lockedThreeCosts = initialSelected.filter(
+    (p) => p.champ.cost === 3,
+  ).length;
+  const maxOneCosts = Math.max(EASIEST_MAX_ONE_COSTS, lockedOneCosts);
+  const maxTwoCosts = Math.max(EASIEST_MAX_TWO_COSTS, lockedTwoCosts);
+  const maxThreeCosts = Math.max(EASIEST_MAX_THREE_COSTS, lockedThreeCosts);
 
   const evaluateState = (
     counts: Int8Array,
     costSum: number,
     fiveCosts: number,
     fourCosts: number,
+    oneCosts: number,
+    twoCosts: number,
     stepsLeft: number,
     collabCount: number,
   ): number => {
@@ -180,9 +219,14 @@ export function solveSmeechComps(
     if (sortBy === "easiest") {
       const cappedActive = stepsLeft === 0 ? Math.min(active, 9) : active;
       const extraActive = stepsLeft === 0 ? Math.max(0, active - 9) : 0;
-      const costPenalty = costSum * 1.1 + fiveCosts * 12 + fourCosts * 2.5;
+      const lowCostPenalty =
+        stepsLeft === 0
+          ? (getLowCostPenalty(oneCosts) + getLowCostPenalty(twoCosts)) * 3.5
+          : (oneCosts > 2 ? 9 : 0) + (twoCosts > 2 ? 9 : 0);
+      const costPenalty =
+        costSum * 0.4 + fiveCosts * 14 + fourCosts * 0.8 + lowCostPenalty;
       return (
-        cappedActive * 65 +
+        cappedActive * 68 +
         extraActive * 6 +
         nearBonus +
         collabBonus -
@@ -203,6 +247,22 @@ export function solveSmeechComps(
       );
     }
 
+    if (sortBy === "most-jazz") {
+      const jazzCount = jazzIdx !== undefined ? counts[jazzIdx] : 0;
+      const jazzBonus = jazzCount * 24 + (jazzCount >= 2 ? 14 : 0);
+      const costPenalty = costSum * 0.55 + fiveCosts * 5 + fourCosts * 1.2;
+      return active * 58 + nearBonus + jazzBonus + collabBonus - costPenalty;
+    }
+
+    if (sortBy === "most-mosher") {
+      const mosherCount = mosherIdx !== undefined ? counts[mosherIdx] : 0;
+      const mosherTierBonus =
+        mosherCount >= 6 ? 32 : mosherCount >= 4 ? 24 : mosherCount >= 2 ? 8 : 0;
+      const mosherBonus = mosherCount * 24 + mosherTierBonus;
+      const costPenalty = costSum * 0.55 + fiveCosts * 5 + fourCosts * 1.2;
+      return active * 58 + nearBonus + mosherBonus + collabBonus - costPenalty;
+    }
+
     if (sortBy === "most-collab") collabBonus = collabCount * 14;
     const costPenalty = costSum * 0.55 + fiveCosts * 5 + fourCosts * 1.2;
     return active * 52 + nearBonus + collabBonus - costPenalty;
@@ -215,6 +275,9 @@ export function solveSmeechComps(
       costSum: initialSelected.reduce((s, p) => s + p.champ.cost, 0),
       fiveCosts: initialSelected.filter((p) => p.champ.cost === 5).length,
       fourCosts: initialSelected.filter((p) => p.champ.cost === 4).length,
+      threeCosts: lockedThreeCosts,
+      oneCosts: lockedOneCosts,
+      twoCosts: lockedTwoCosts,
       collabCount: initialSelected.filter((p) => p.isCollab).length,
       score: 0,
       key: initialSelected
@@ -241,14 +304,29 @@ export function solveSmeechComps(
         if (pickedSet.has(cand.champ.id)) continue;
         if (hasKdaAkali && cand.champ.enId === S19_IDS.AKALI_TD) continue;
         if (hasTdAkali && cand.champ.enId === S19_IDS.AKALI_KDA) continue;
+        if (sortBy === "easiest") {
+          if (cand.champ.cost === 1 && state.oneCosts >= maxOneCosts) continue;
+          if (cand.champ.cost === 2 && state.twoCosts >= maxTwoCosts) continue;
+          if (cand.champ.cost === 3 && state.threeCosts >= maxThreeCosts)
+            continue;
+        }
 
-        let useful = false;
-        for (const idx of cand.idxs) {
-          const cur = state.counts[idx];
-          const req = MIN_REQ[idx];
-          if (cur < req && (cur > 0 || req <= 1 + stepsLeftAfter)) {
-            useful = true;
-            break;
+        let useful =
+          (sortBy === "most-jazz" &&
+            jazzIdx !== undefined &&
+            cand.idxs.includes(jazzIdx)) ||
+          (sortBy === "most-mosher" &&
+            mosherIdx !== undefined &&
+            cand.idxs.includes(mosherIdx)) ||
+          (sortBy === "most-collab" && cand.isCollab);
+        if (!useful) {
+          for (const idx of cand.idxs) {
+            const cur = state.counts[idx];
+            const req = MIN_REQ[idx];
+            if (cur < req && (cur > 0 || req <= 1 + stepsLeftAfter)) {
+              useful = true;
+              break;
+            }
           }
         }
         if (!useful) continue;
@@ -266,6 +344,9 @@ export function solveSmeechComps(
         const nextCost = state.costSum + cand.champ.cost;
         const nextFive = state.fiveCosts + (cand.champ.cost === 5 ? 1 : 0);
         const nextFour = state.fourCosts + (cand.champ.cost === 4 ? 1 : 0);
+        const nextThree = state.threeCosts + (cand.champ.cost === 3 ? 1 : 0);
+        const nextOne = state.oneCosts + (cand.champ.cost === 1 ? 1 : 0);
+        const nextTwo = state.twoCosts + (cand.champ.cost === 2 ? 1 : 0);
         const nextCollab = state.collabCount + (cand.isCollab ? 1 : 0);
 
         nextMap.set(key, {
@@ -274,12 +355,17 @@ export function solveSmeechComps(
           costSum: nextCost,
           fiveCosts: nextFive,
           fourCosts: nextFour,
+          threeCosts: nextThree,
+          oneCosts: nextOne,
+          twoCosts: nextTwo,
           collabCount: nextCollab,
           score: evaluateState(
             nextCounts,
             nextCost,
             nextFive,
             nextFour,
+            nextOne,
+            nextTwo,
             stepsLeftAfter,
             nextCollab,
           ),
@@ -306,7 +392,16 @@ export function solveSmeechComps(
     }
     if (activeTraits.length < SMEECH_MIN_TRAITS) continue;
 
+    const priorityTraitId =
+      sortBy === "most-jazz"
+        ? S19_IDS.JAZZ_TRAIT
+        : sortBy === "most-mosher"
+          ? S19_IDS.MOSHER_TRAIT
+          : S19_IDS.COLLAB_TRAIT;
+
     activeTraits.sort((a, b) => {
+      if (a.trait.id === priorityTraitId) return -1;
+      if (b.trait.id === priorityTraitId) return 1;
       if (a.trait.id === S19_IDS.COLLAB_TRAIT) return -1;
       if (b.trait.id === S19_IDS.COLLAB_TRAIT) return 1;
       return (
@@ -330,15 +425,24 @@ export function solveSmeechComps(
       totalCost: state.costSum,
       fiveCostCount: state.fiveCosts,
       fourCostCount: state.fourCosts,
+      oneCostCount: state.oneCosts,
+      twoCostCount: state.twoCosts,
       collabUsedCount: state.collabCount,
+      jazzCount: jazzIdx !== undefined ? state.counts[jazzIdx] : 0,
+      mosherCount: mosherIdx !== undefined ? state.counts[mosherIdx] : 0,
       emblemTraitIds: [...emblemTraitIds],
     });
   }
 
   valid.sort((a, b) => {
     if (sortBy === "easiest") {
+      const aLowPen =
+        getLowCostPenalty(a.oneCostCount) + getLowCostPenalty(a.twoCostCount);
+      const bLowPen =
+        getLowCostPenalty(b.oneCostCount) + getLowCostPenalty(b.twoCostCount);
       return (
         a.fiveCostCount - b.fiveCostCount ||
+        aLowPen - bLowPen ||
         a.totalCost - b.totalCost ||
         b.collabUsedCount - a.collabUsedCount ||
         b.activeTraitCount - a.activeTraitCount
@@ -355,6 +459,22 @@ export function solveSmeechComps(
     if (sortBy === "most-collab") {
       return (
         b.collabUsedCount - a.collabUsedCount ||
+        b.activeTraitCount - a.activeTraitCount ||
+        a.fiveCostCount - b.fiveCostCount ||
+        a.totalCost - b.totalCost
+      );
+    }
+    if (sortBy === "most-jazz") {
+      return (
+        b.jazzCount - a.jazzCount ||
+        b.activeTraitCount - a.activeTraitCount ||
+        a.fiveCostCount - b.fiveCostCount ||
+        a.totalCost - b.totalCost
+      );
+    }
+    if (sortBy === "most-mosher") {
+      return (
+        b.mosherCount - a.mosherCount ||
         b.activeTraitCount - a.activeTraitCount ||
         a.fiveCostCount - b.fiveCostCount ||
         a.totalCost - b.totalCost
