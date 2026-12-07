@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { COST_META, S19_CHAMPIONS } from "../../data/s19";
 import { S19_ITEMS } from "../../data/s19-items";
 import { S19_IDS } from "../../domain/rules";
@@ -49,7 +49,6 @@ export function SmeechSolverModal({
   const [emblemTraitIds, setEmblemTraitIds] = useState<string[]>([]);
   const [showEmblems, setShowEmblems] = useState(false);
   const [sortBy, setSortBy] = useState<SmeechSortMode>("easiest");
-  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     if (!open) return;
@@ -138,10 +137,10 @@ export function SmeechSolverModal({
     );
   };
 
-  const applyParsedText = (raw: string, sourceLabel: string) => {
+  const applyParsedText = (raw: string) => {
     const { matched, unmatched } = parseCollabChampionsText(raw);
     if (matched.length === 0) {
-      setImportFeedback(t.collabNoMatch(sourceLabel));
+      setImportFeedback(t.collabNoMatch);
       return;
     }
     const merged = Array.from(
@@ -149,19 +148,7 @@ export function SmeechSolverModal({
     );
     onChangeCollabIds(merged);
     setPasteText("");
-    setImportFeedback(t.collabMatched(sourceLabel, matched.length, unmatched));
-  };
-
-  const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const content = typeof reader.result === "string" ? reader.result : "";
-      applyParsedText(content, t.sourceFile(file.name));
-    };
-    reader.readAsText(file, "utf-8");
-    e.target.value = "";
+    setImportFeedback(t.collabMatched(matched.length, unmatched));
   };
 
   const selectedCollabChamps = collabChampIds
@@ -267,7 +254,7 @@ export function SmeechSolverModal({
                 }}
                 onKeyDown={(e) => {
                   if (e.key === "Enter" && pasteText.trim()) {
-                    applyParsedText(pasteText, t.sourceText);
+                    applyParsedText(pasteText);
                   }
                 }}
                 placeholder={t.collabPastePlaceholder}
@@ -277,24 +264,10 @@ export function SmeechSolverModal({
                 type="button"
                 className="btn-toolbar"
                 disabled={!pasteText.trim()}
-                onClick={() => applyParsedText(pasteText, t.sourceText)}
+                onClick={() => applyParsedText(pasteText)}
               >
                 {t.recognizeBtn}
               </button>
-              <button
-                type="button"
-                className="btn-toolbar"
-                onClick={() => fileInputRef.current?.click()}
-              >
-                {t.uploadFileBtn}
-              </button>
-              <input
-                ref={fileInputRef}
-                type="file"
-                accept=".txt,.json,.csv"
-                className="visually-hidden"
-                onChange={handleFileUpload}
-              />
             </div>
 
             {importFeedback && (

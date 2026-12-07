@@ -386,7 +386,7 @@ export function solveSmeechComps(
   return diverse;
 }
 
-/** Parse pasted text or JSON/CSV file contents into matched S19 champions */
+/** Parse typed or pasted text into matched S19 champions */
 export function parseCollabChampionsText(raw: string): {
   matched: Champion[];
   unmatched: string[];
