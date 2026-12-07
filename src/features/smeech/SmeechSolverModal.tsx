@@ -7,7 +7,6 @@ import {
   type SmeechSolution,
   type SmeechSortMode,
   getNonUniqueTrait,
-  parseCollabChampionsText,
   solveSmeechComps,
 } from "../../domain/smeechSolver";
 import { useI18n } from "../../i18n/I18nContext";
@@ -42,8 +41,6 @@ export function SmeechSolverModal({
   const { locale, t } = useI18n();
   const [pickerCost, setPickerCost] = useState<number | null>(null);
   const [pickerSearch, setPickerSearch] = useState("");
-  const [pasteText, setPasteText] = useState("");
-  const [importFeedback, setImportFeedback] = useState<string | null>(null);
   const [keepBoardUnits, setKeepBoardUnits] = useState(false);
   const [allowUnlockables, setAllowUnlockables] = useState(false);
   const [emblemTraitIds, setEmblemTraitIds] = useState<string[]>([]);
@@ -137,20 +134,6 @@ export function SmeechSolverModal({
     );
   };
 
-  const applyParsedText = (raw: string) => {
-    const { matched, unmatched } = parseCollabChampionsText(raw);
-    if (matched.length === 0) {
-      setImportFeedback(t.collabNoMatch);
-      return;
-    }
-    const merged = Array.from(
-      new Set([...collabChampIds, ...matched.map((c) => c.id)]),
-    );
-    onChangeCollabIds(merged);
-    setPasteText("");
-    setImportFeedback(t.collabMatched(matched.length, unmatched));
-  };
-
   const selectedCollabChamps = collabChampIds
     .map((id) => S19_CHAMPIONS.find((c) => c.id === id))
     .filter((c): c is NonNullable<typeof c> => Boolean(c));
@@ -209,10 +192,7 @@ export function SmeechSolverModal({
                 <button
                   type="button"
                   className="btn-text-clear"
-                  onClick={() => {
-                    onChangeCollabIds([]);
-                    setImportFeedback(null);
-                  }}
+                  onClick={() => onChangeCollabIds([])}
                 >
                   {t.clear}
                 </button>
@@ -242,37 +222,6 @@ export function SmeechSolverModal({
                 })
               )}
             </div>
-
-            <div className="collab-upload-row">
-              <input
-                type="text"
-                className="collab-paste-input"
-                value={pasteText}
-                onChange={(e) => {
-                  setPasteText(e.target.value);
-                  if (importFeedback) setImportFeedback(null);
-                }}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" && pasteText.trim()) {
-                    applyParsedText(pasteText);
-                  }
-                }}
-                placeholder={t.collabPastePlaceholder}
-                aria-label={t.collabPastePlaceholder}
-              />
-              <button
-                type="button"
-                className="btn-toolbar"
-                disabled={!pasteText.trim()}
-                onClick={() => applyParsedText(pasteText)}
-              >
-                {t.recognizeBtn}
-              </button>
-            </div>
-
-            {importFeedback && (
-              <div className="collab-import-feedback">{importFeedback}</div>
-            )}
 
             <div className="collab-picker-controls">
               <div className="collab-cost-tabs">

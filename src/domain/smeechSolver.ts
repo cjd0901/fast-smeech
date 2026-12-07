@@ -1,6 +1,5 @@
 import { CHAMPION_MAP, S19_CHAMPIONS, S19_TRAITS, TRAIT_MAP } from "../data/s19";
 import { ITEM_MAP } from "../data/s19-items";
-import { getAllChampionNames } from "../i18n/dataLocale";
 import type { BoardUnit, Champion, Trait } from "../types/tft";
 import {
   S19_IDS,
@@ -384,68 +383,6 @@ export function solveSmeechComps(
   }
 
   return diverse;
-}
-
-/** Parse typed or pasted text into matched S19 champions */
-export function parseCollabChampionsText(raw: string): {
-  matched: Champion[];
-  unmatched: string[];
-} {
-  const trimmed = raw.trim();
-  if (!trimmed) return { matched: [], unmatched: [] };
-
-  let tokens: string[] = [];
-  if (trimmed.startsWith("[") || trimmed.startsWith("{")) {
-    try {
-      const parsed = JSON.parse(trimmed);
-      if (Array.isArray(parsed)) {
-        tokens = parsed.map((x) => String(x).trim()).filter(Boolean);
-      } else if (parsed && Array.isArray(parsed.collab)) {
-        tokens = parsed.collab
-          .map((x: unknown) => String(x).trim())
-          .filter(Boolean);
-      } else if (parsed && Array.isArray(parsed.champions)) {
-        tokens = parsed.champions
-          .map((x: unknown) => String(x).trim())
-          .filter(Boolean);
-      }
-    } catch {
-      // Fallback to text splitting
-    }
-  }
-
-  if (tokens.length === 0) {
-    tokens = trimmed
-      .split(/[\s,，、;；|/\r\n]+/)
-      .map((s) => s.trim())
-      .filter(Boolean);
-  }
-
-  const eligible = S19_CHAMPIONS.filter((c) => c.cost <= 5);
-  const matchedMap = new Map<string, Champion>();
-  const unmatched: string[] = [];
-
-  for (const tok of tokens) {
-    const low = tok.toLowerCase();
-    // Exact match across CN / TW / EN official names or ID
-    let found = eligible.find(
-      (c) =>
-        c.id === tok ||
-        getAllChampionNames(c).some((n) => n.toLowerCase() === low),
-    );
-    if (!found) {
-      found = eligible.find((c) =>
-        getAllChampionNames(c).some((n) => n.toLowerCase().includes(low)),
-      );
-    }
-    if (found) matchedMap.set(found.id, found);
-    else unmatched.push(tok);
-  }
-
-  return {
-    matched: Array.from(matchedMap.values()),
-    unmatched,
-  };
 }
 
 export function getNonUniqueTrait(traitId: string): Trait | null {

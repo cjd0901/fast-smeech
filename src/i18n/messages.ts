@@ -160,10 +160,6 @@ export interface Messages {
   smeechStep1: string;
   smeechPickedCount: (n: number) => string;
   collabEmptyHint: string;
-  collabPastePlaceholder: string;
-  recognizeBtn: string;
-  collabNoMatch: string;
-  collabMatched: (n: number, unmatched: string[]) => string;
   searchChampShort: string;
   collabTagShort: string;
   collabDotShort: string;
@@ -380,15 +376,10 @@ export const MESSAGES: Record<Locale, Messages> = {
 
     smeechModalTitle: "⚡ 史密奇解锁阵容求解器",
     smeechRulePill: "9级 · ≥9 非单人羁绊",
-    smeechModalSub: "点选或输入当局的【合奏】英雄，自动计算在 9 级成型并解锁史密奇的阵容方案",
+    smeechModalSub: "点选当局的【合奏】英雄，自动计算在 9 级成型并解锁史密奇的阵容方案",
     smeechStep1: "1. 当局【合奏】英雄",
     smeechPickedCount: (n) => `已选 ${n}`,
     collabEmptyHint: "未选择合奏英雄（也可直接按无合奏方案求解，建议选出当局 3~6 位合奏英雄以大幅降费）",
-    collabPastePlaceholder: "输入/粘贴合奏英雄名（空格或逗号分隔）...",
-    recognizeBtn: "识别",
-    collabNoMatch: "未识别到有效英雄名，请检查输入格式",
-    collabMatched: (n, u) =>
-      `成功识别 ${n} 位合奏英雄${u.length > 0 ? `（未匹配：${u.slice(0, 3).join("、")}）` : ""}`,
     searchChampShort: "搜英雄...",
     collabTagShort: "合奏",
     collabDotShort: "合",
@@ -607,15 +598,10 @@ export const MESSAGES: Record<Locale, Messages> = {
 
     smeechModalTitle: "⚡ 斯米奇解鎖陣容求解器",
     smeechRulePill: "9等 · ≥9 非唯一特性",
-    smeechModalSub: "點選或輸入本局的【合作】英雄，自動計算在 9 等成型並解鎖斯米奇的陣容方案",
+    smeechModalSub: "點選本局的【合作】英雄，自動計算在 9 等成型並解鎖斯米奇的陣容方案",
     smeechStep1: "1. 本局【合作】英雄",
     smeechPickedCount: (n) => `已選 ${n}`,
     collabEmptyHint: "未選擇合作英雄（亦可直接以無合作方案求解，建議選出本局 3~6 位合作英雄以大幅降費）",
-    collabPastePlaceholder: "輸入/貼上合作英雄名稱（空白或逗號分隔）...",
-    recognizeBtn: "辨識",
-    collabNoMatch: "未辨識到有效英雄名稱，請檢查輸入格式",
-    collabMatched: (n, u) =>
-      `成功辨識 ${n} 位合作英雄${u.length > 0 ? `（未符合：${u.slice(0, 3).join("、")}）` : ""}`,
     searchChampShort: "搜英雄...",
     collabTagShort: "合作",
     collabDotShort: "合",
@@ -842,16 +828,11 @@ export const MESSAGES: Record<Locale, Messages> = {
     smeechModalTitle: "⚡ Smeech Unlock Comp Solver",
     smeechRulePill: "Lv.9 · ≥9 Non-Unique Traits",
     smeechModalSub:
-      "Select or type your match's Collab champions to compute optimal Level 9 Smeech unlock boards",
+      "Select your match's Collab champions to compute optimal Level 9 Smeech unlock boards",
     smeechStep1: "1. Match Collab Champions",
     smeechPickedCount: (n) => `${n} selected`,
     collabEmptyHint:
       "No Collab champions selected yet (you can still solve without Collab, or pick 3–6 match Collab units for cheaper boards)",
-    collabPastePlaceholder: "Paste Collab champion names (space or comma separated)...",
-    recognizeBtn: "Parse",
-    collabNoMatch: "No valid champion names found",
-    collabMatched: (n, u) =>
-      `Matched ${n} Collab champions${u.length > 0 ? ` (unmatched: ${u.slice(0, 3).join(", ")})` : ""}`,
     searchChampShort: "Filter...",
     collabTagShort: "Collab",
     collabDotShort: "C",

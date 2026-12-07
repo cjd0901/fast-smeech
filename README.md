@@ -45,7 +45,7 @@ Get the latest prebuilt desktop installer from [**GitHub Releases (Latest)**](ht
 ## Core Features
 
 ### ⚡ Smeech Unlock Solver & Dynamic Match Collab
-Configure your current match's randomized **Collab** champions by clicking portraits or pasting champion names. The built-in beam-search solver computes optimal Level 9 compositions that activate **≥ 9 non-unique traits** to unlock **Smeech**:
+Select your current match's randomized **Collab** champions directly from the portrait picker. The built-in beam-search solver computes optimal Level 9 compositions that activate **≥ 9 non-unique traits** to unlock **Smeech**:
 - Sort plans by **Cheapest** (lowest gold & 0 five-cost priority), **High Cap** (5-cost / 4-cost late-game carries), **Most Traits**, or **Most Collab**.
 - Optional **Lock current board units**, **Allow unlockable units**, and **Trait Emblems** support.
 - **One-click deploy** directly onto the hex board.

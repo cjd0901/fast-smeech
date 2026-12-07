@@ -411,51 +411,6 @@
   color: var(--text-muted);
 }
 
-.collab-upload-row {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
-}
-
-.collab-paste-input {
-  flex: 1;
-  min-width: 0;
-  height: 30px;
-  padding: 0 9px;
-  border-radius: 8px;
-  border: 1px solid var(--border-subtle);
-  background: rgba(8, 11, 18, 0.78);
-  color: var(--text-primary);
-  font-size: 12px;
-  outline: none;
-}
-
-.collab-paste-input:focus {
-  border-color: rgba(124, 238, 255, 0.55);
-}
-
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  border: 0;
-}
-
-.collab-import-feedback {
-  font-size: 11.5px;
-  color: #6ee7b7;
-  padding: 4px 8px;
-  border-radius: 6px;
-  background: rgba(37, 184, 100, 0.12);
-  border: 1px solid rgba(56, 217, 132, 0.3);
-  flex-shrink: 0;
-}
-
 .collab-picker-controls {
   display: flex;
   align-items: center;
