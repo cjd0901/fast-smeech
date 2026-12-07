@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       release_draft:
-        description: "Publish release as draft"
+        description: "Keep release as draft after build"
         type: boolean
-        default: true
+        default: false
 
 jobs:
   publish-tauri:
@@ -88,6 +88,37 @@ jobs:
             - **macOS (Intel x64)**: `*_x64.dmg`
             - **Windows (x64)**: `*_x64-setup.exe` / `*_x64_en-US.msi`
             - **Windows (ARM64)**: `*_arm64-setup.exe` / `*_arm64_en-US.msi`
-          releaseDraft: ${{ github.event_name != 'workflow_dispatch' || inputs.release_draft }}
+          # Always build into a draft first so partial multi-platform builds are never exposed
+          releaseDraft: true
           prerelease: false
           args: ${{ matrix.args }}
+
+  finalize-release:
+    name: Publish Release
+    needs: publish-tauri
+    if: ${{ github.event_name != 'workflow_dispatch' || !inputs.release_draft }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Publish draft release as Latest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION=$(jq -r '.version' src-tauri/tauri.conf.json)
+          TAG="v${VERSION}"
+          RELEASE_ID=$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=30" \
+            | jq -r --arg tag "$TAG" '[.[] | select(.tag_name == $tag and .draft == true)][0].id // empty')
+
+          if [ -z "$RELEASE_ID" ]; then
+            echo "No draft release found for ${TAG} (it may already be published)."
+            exit 0
+          fi
+
+          gh api --method PATCH "repos/${GITHUB_REPOSITORY}/releases/${RELEASE_ID}" \
+            -F draft=false \
+            -f make_latest=true
+          echo "Published ${TAG} (release #${RELEASE_ID}) as Latest."
