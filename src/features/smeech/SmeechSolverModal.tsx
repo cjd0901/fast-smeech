@@ -443,6 +443,13 @@ export function SmeechSolverModal({
                 </button>
                 <button
                   type="button"
+                  className={`seg-btn${sortBy === "high-cap" ? " is-active" : ""}`}
+                  onClick={() => setSortBy("high-cap")}
+                >
+                  {t.sortHighCap}
+                </button>
+                <button
+                  type="button"
                   className={`seg-btn${sortBy === "most-traits" ? " is-active" : ""}`}
                   onClick={() => setSortBy("most-traits")}
                 >
@@ -478,7 +485,7 @@ export function SmeechSolverModal({
                           {t.totalCostBadge(sol.totalCost)}
                         </span>
                         <span
-                          className={`sol-meta-pill${sol.fiveCostCount === 0 ? " is-cheap" : ""}`}
+                          className={`sol-meta-pill${sol.fiveCostCount === 0 ? " is-cheap" : " is-five-cost"}`}
                         >
                           {sol.fiveCostCount === 0
                             ? t.zeroFiveCost

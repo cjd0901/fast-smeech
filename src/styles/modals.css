@@ -336,6 +336,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  flex-wrap: wrap;
   flex-shrink: 0;
 }
 
@@ -724,6 +725,12 @@
 .sol-meta-pill.is-cheap {
   background: rgba(37, 184, 100, 0.18);
   color: #6ee7b7;
+}
+
+.sol-meta-pill.is-five-cost {
+  background: rgba(245, 185, 66, 0.18);
+  border: 1px solid rgba(245, 185, 66, 0.35);
+  color: #fcd34d;
 }
 
 .sol-collab-pill {

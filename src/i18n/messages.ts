@@ -176,6 +176,7 @@ export interface Messages {
   smeechStep2: string;
   solutionsCount: (n: number) => string;
   sortEasiest: string;
+  sortHighCap: string;
   sortMostTraits: string;
   sortMostCollab: string;
   smeechNoSolution1: string;
@@ -403,6 +404,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     smeechStep2: "2. 可解锁史密奇的阵容",
     solutionsCount: (n) => `${n} 套方案`,
     sortEasiest: "最易成型",
+    sortHighCap: "高上限",
     sortMostTraits: "最多羁绊",
     sortMostCollab: "优先合奏",
     smeechNoSolution1: "当前限定条件下未找到 ≥ 9 非单人羁绊的 9 人口组合。",
@@ -632,6 +634,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     smeechStep2: "2. 可解鎖斯米奇的陣容",
     solutionsCount: (n) => `${n} 套方案`,
     sortEasiest: "最易成型",
+    sortHighCap: "高上限",
     sortMostTraits: "最多特性",
     sortMostCollab: "優先合作",
     smeechNoSolution1: "目前限定條件下找不到 ≥ 9 項非唯一特性的 9 人口組合。",
@@ -870,6 +873,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     smeechStep2: "2. Smeech Unlock Solutions",
     solutionsCount: (n) => `${n} plans`,
     sortEasiest: "Cheapest",
+    sortHighCap: "High Cap",
     sortMostTraits: "Most Traits",
     sortMostCollab: "Most Collab",
     smeechNoSolution1:

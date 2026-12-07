@@ -11,7 +11,7 @@ import {
 export const SMEECH_TARGET_LEVEL = 9;
 export const SMEECH_MIN_TRAITS = 9;
 
-export type SmeechSortMode = "easiest" | "most-traits" | "most-collab";
+export type SmeechSortMode = "easiest" | "high-cap" | "most-traits" | "most-collab";
 
 export interface SmeechSolverOptions {
   collabIds: string[];
@@ -106,11 +106,11 @@ export function solveSmeechComps(
     .sort((a, b) => {
       const aOne = a.idxs.some((i) => MIN_REQ[i] === 1) ? 1 : 0;
       const bOne = b.idxs.some((i) => MIN_REQ[i] === 1) ? 1 : 0;
-      return (
-        b.idxs.length - a.idxs.length ||
-        bOne - aOne ||
-        a.champ.cost - b.champ.cost
-      );
+      const costDiff =
+        sortBy === "high-cap"
+          ? b.champ.cost - a.champ.cost
+          : a.champ.cost - b.champ.cost;
+      return b.idxs.length - a.idxs.length || bOne - aOne || costDiff;
     });
 
   const baseCounts = new Int8Array(NUM_TRAITS);
@@ -152,7 +152,7 @@ export function solveSmeechComps(
   }
 
   const remainingDepth = Math.max(0, SMEECH_TARGET_LEVEL - usedLockedSlots);
-  const BEAM_WIDTH = 200;
+  const BEAM_WIDTH = sortBy === "high-cap" ? 260 : 200;
 
   const evaluateState = (
     counts: Int8Array,
@@ -188,6 +188,19 @@ export function solveSmeechComps(
         nearBonus +
         collabBonus -
         costPenalty
+      );
+    }
+
+    if (sortBy === "high-cap") {
+      const cappedActive = stepsLeft === 0 ? Math.min(active, 9) : active;
+      const extraActive = stepsLeft === 0 ? Math.max(0, active - 9) : 0;
+      const valueBonus = fiveCosts * 16 + fourCosts * 5.5 + costSum * 0.9;
+      return (
+        cappedActive * 72 +
+        extraActive * 8 +
+        nearBonus +
+        collabBonus +
+        valueBonus
       );
     }
 
@@ -304,7 +317,11 @@ export function solveSmeechComps(
 
     const champions = state.picks
       .map((p) => p.champ)
-      .sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, "zh-CN"));
+      .sort((a, b) => {
+        const costDiff =
+          sortBy === "high-cap" ? b.cost - a.cost : a.cost - b.cost;
+        return costDiff || a.name.localeCompare(b.name, "zh-CN");
+      });
 
     valid.push({
       id: state.key,
@@ -326,6 +343,14 @@ export function solveSmeechComps(
         a.totalCost - b.totalCost ||
         b.collabUsedCount - a.collabUsedCount ||
         b.activeTraitCount - a.activeTraitCount
+      );
+    }
+    if (sortBy === "high-cap") {
+      return (
+        b.fiveCostCount - a.fiveCostCount ||
+        b.totalCost - a.totalCost ||
+        b.activeTraitCount - a.activeTraitCount ||
+        b.fourCostCount - a.fourCostCount
       );
     }
     if (sortBy === "most-collab") {
