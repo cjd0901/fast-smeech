@@ -41,10 +41,9 @@ export function TraitGrid({
           if (!champs.some((c) => c.cost === selectedCost)) return false;
         }
         if (q) {
-          const locTrait = getTraitText(trait, locale);
-          const matchTrait =
-            getAllTraitNames(trait).some((n) => n.toLowerCase().includes(q)) ||
-            locTrait.description.toLowerCase().includes(q);
+          const matchTrait = getAllTraitNames(trait).some((n) =>
+            n.toLowerCase().includes(q),
+          );
           const matchChamp = champs.some((c) =>
             getAllChampionNames(c).some((n) => n.toLowerCase().includes(q)),
           );

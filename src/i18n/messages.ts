@@ -229,7 +229,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     navBuilder: "阵容构筑",
     navChampions: "英雄图鉴",
     navTraits: "羁绊总览",
-    searchPlaceholder: "搜索英雄 / 羁绊 / 解锁任务...",
+    searchPlaceholder: "搜索英雄 / 羁绊...",
     clearSearch: "清空搜索",
 
     all: "全部",
@@ -325,8 +325,8 @@ export const MESSAGES: Record<Locale, Messages> = {
     expandBoard: "展开棋盘 ▾",
     rosterEmptyHint: "暂无上阵弈子 — 点击下方英雄或点击「⚡ 史密奇解锁器」开始搭配",
     hexTooltipOccupied: (n, s, c) =>
-      `${n}（${s}★ · ${c}费）\n左键选中配置星级/装备，右键下阵，拖拽可换位`,
-    hexTooltipEmpty: (r, c) => `第 ${r} 排 · 第 ${c} 列（拖拽英雄到此上阵）`,
+      `${n}（${s}★ · ${c}费）\n左键选中配置星级/装备，右键下阵`,
+    hexTooltipEmpty: (r, c) => `第 ${r} 排 · 第 ${c} 列`,
     removeUnit: "下阵",
 
     liveSynergies: "实时羁绊",
@@ -336,7 +336,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     smeechNonUniqueProgress: (c, needLv9) =>
       `${c} / 9 非单人${needLv9 ? " (需9级)" : ""}`,
     synergyEmptyTitle: "暂无上阵弈子",
-    synergyEmptyHint: "点击下方英雄卡片，或拖拽英雄到 4×7 棋盘格子即可自动计算羁绊",
+    synergyEmptyHint: "点击下方英雄卡片加入 4×7 棋盘，即可自动计算羁绊",
     emblemShortTag: (n) => `+${n}纹`,
 
     sideTabRec: "✦ 推荐补牌",
@@ -356,8 +356,8 @@ export const MESSAGES: Record<Locale, Messages> = {
 
     poolChampsTab: "英雄池",
     poolItemsTab: "装备与纹章",
-    equipTargetSelected: (n) => `当前装备目标：${n}（点击装备或拖至棋盘）`,
-    equipTargetNone: "先点击棋盘上的弈子，或直接把装备拖到棋子上",
+    equipTargetSelected: (n) => `当前装备目标：${n}（点击装备即可穿戴）`,
+    equipTargetNone: "请先点击选中棋盘上的弈子，再点击装备穿戴",
     itemSearchPlaceholder: "搜索装备 / 纹章...",
 
     modalLibraryTab: (n) => `我的阵容库 (${n})`,
@@ -429,11 +429,11 @@ export const MESSAGES: Record<Locale, Messages> = {
     toastLowerLevelLock: (n, l) =>
       `棋盘上的「${n}」需 ${l} 级解锁，请先下阵再降级`,
     toastLowerLevelMin: (l) => `当前阵容至少需要 ${l} 级`,
-    toastDropItemOnHero: "请将装备拖放到有英雄的格子上",
+    toastDropItemOnHero: "请选择棋盘上已有英雄的格子穿戴装备",
     toastEquipFail: "无法穿戴该装备",
     toastEquippedOn: (c, i) => `已为「${c}」穿戴「${i}」`,
     toastNeedHeroForItem: "请先上阵至少 1 位英雄，再穿戴装备或纹章",
-    toastSelectHeroForItem: "请先点击选中棋盘上的目标弈子，或拖拽装备到对应格子",
+    toastSelectHeroForItem: "请先点击选中棋盘上的目标弈子",
     toastClearedBoard: "已清空棋盘",
     toastSaveEmpty: "棋盘为空，先上阵英雄再保存吧",
     toastSavedComp: (n) => `已保存阵容「${n}」`,
@@ -460,7 +460,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     navBuilder: "陣容構築",
     navChampions: "英雄圖鑑",
     navTraits: "特性總覽",
-    searchPlaceholder: "搜尋英雄 / 特性 / 解鎖任務...",
+    searchPlaceholder: "搜尋英雄 / 特性...",
     clearSearch: "清除搜尋",
 
     all: "全部",
@@ -555,8 +555,8 @@ export const MESSAGES: Record<Locale, Messages> = {
     expandBoard: "展開棋盤 ▾",
     rosterEmptyHint: "尚未部署英雄 — 點擊下方英雄或點「⚡ 斯米奇解鎖器」開始構築",
     hexTooltipOccupied: (n, s, c) =>
-      `${n}（${s}★ · ${c}費）\n左鍵選取調整星等/裝備，右鍵下場，拖曳可換位`,
-    hexTooltipEmpty: (r, c) => `第 ${r} 排 · 第 ${c} 列（拖曳英雄至此上場）`,
+      `${n}（${s}★ · ${c}費）\n左鍵選取調整星等/裝備，右鍵下場`,
+    hexTooltipEmpty: (r, c) => `第 ${r} 排 · 第 ${c} 列`,
     removeUnit: "下場",
 
     liveSynergies: "即時特性",
@@ -566,7 +566,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     smeechNonUniqueProgress: (c, needLv9) =>
       `${c} / 9 非唯一${needLv9 ? " (需9等)" : ""}`,
     synergyEmptyTitle: "尚未部署英雄",
-    synergyEmptyHint: "點擊下方英雄卡片，或拖曳英雄到 4×7 棋盤格即可即時計算特性",
+    synergyEmptyHint: "點擊下方英雄卡片加入 4×7 棋盤，即可即時計算特性",
     emblemShortTag: (n) => `+${n}紋`,
 
     sideTabRec: "✦ 推薦補牌",
@@ -586,8 +586,8 @@ export const MESSAGES: Record<Locale, Messages> = {
 
     poolChampsTab: "英雄池",
     poolItemsTab: "裝備與紋章",
-    equipTargetSelected: (n) => `目前裝備目標：${n}（點擊裝備或拖曳至棋盤）`,
-    equipTargetNone: "先點擊棋盤上的英雄，或直接將裝備拖曳至英雄格上",
+    equipTargetSelected: (n) => `目前裝備目標：${n}（點擊裝備即可穿戴）`,
+    equipTargetNone: "請先點選棋盤上的英雄，再點擊裝備穿戴",
     itemSearchPlaceholder: "搜尋裝備 / 紋章...",
 
     modalLibraryTab: (n) => `我的陣容庫 (${n})`,
@@ -659,11 +659,11 @@ export const MESSAGES: Record<Locale, Messages> = {
     toastLowerLevelLock: (n, l) =>
       `棋盤上的「${n}」需達 ${l} 等解鎖，請先下場再降等`,
     toastLowerLevelMin: (l) => `目前陣容至少需要 ${l} 等`,
-    toastDropItemOnHero: "請將裝備拖曳至已有英雄的格子上",
+    toastDropItemOnHero: "請選擇棋盤上已有英雄的格子穿戴裝備",
     toastEquipFail: "無法裝備此道具",
     toastEquippedOn: (c, i) => `已為「${c}」裝備「${i}」`,
     toastNeedHeroForItem: "請先上場至少 1 位英雄，再裝備道具或紋章",
-    toastSelectHeroForItem: "請先點選棋盤上的目標英雄，或將裝備拖曳至對應格子",
+    toastSelectHeroForItem: "請先點選棋盤上的目標英雄",
     toastClearedBoard: "已清空棋盤",
     toastSaveEmpty: "棋盤為空，請先上場英雄再儲存",
     toastSavedComp: (n) => `已儲存陣容「${n}」`,
@@ -787,8 +787,8 @@ export const MESSAGES: Record<Locale, Messages> = {
     rosterEmptyHint:
       'No units on board — click champions below or open "⚡ Smeech Solver" to start',
     hexTooltipOccupied: (n, s, c) =>
-      `${n} (${s}★ · ${c}-Cost)\nLeft-click to edit star/items, right-click to remove, drag to reposition`,
-    hexTooltipEmpty: (r, c) => `Row ${r} · Col ${c} (Drag a champion here)`,
+      `${n} (${s}★ · ${c}-Cost)\nLeft-click to edit star/items, right-click to remove`,
+    hexTooltipEmpty: (r, c) => `Row ${r} · Col ${c}`,
     removeUnit: "Remove",
 
     liveSynergies: "Active Traits",
@@ -799,7 +799,7 @@ export const MESSAGES: Record<Locale, Messages> = {
       `${c} / 9 Non-Unique${needLv9 ? " (Lv.9)" : ""}`,
     synergyEmptyTitle: "No units deployed",
     synergyEmptyHint:
-      "Click champions below or drag them onto the 4×7 hex board to calculate live traits",
+      "Click champions below to deploy onto the 4×7 hex board and calculate live traits",
     emblemShortTag: (n) => `+${n} Emb`,
 
     sideTabRec: "✦ Suggest",
@@ -822,8 +822,8 @@ export const MESSAGES: Record<Locale, Messages> = {
 
     poolChampsTab: "Champions",
     poolItemsTab: "Items & Emblems",
-    equipTargetSelected: (n) => `Equip target: ${n} (click item or drag to hex)`,
-    equipTargetNone: "Select a board unit first, or drag any item directly onto a hex",
+    equipTargetSelected: (n) => `Equip target: ${n} (click an item to equip)`,
+    equipTargetNone: "Select a board unit first, then click an item to equip",
     itemSearchPlaceholder: "Search items / emblems...",
 
     modalLibraryTab: (n) => `Saved Comps (${n})`,
@@ -902,11 +902,11 @@ export const MESSAGES: Record<Locale, Messages> = {
     toastLowerLevelLock: (n, l) =>
       `${n} on board requires Level ${l} — remove it before lowering level`,
     toastLowerLevelMin: (l) => `Current board requires at least Level ${l}`,
-    toastDropItemOnHero: "Drop items onto a hex occupied by a champion",
+    toastDropItemOnHero: "Select a hex occupied by a champion to equip items",
     toastEquipFail: "Cannot equip this item",
     toastEquippedOn: (c, i) => `Equipped ${i} on ${c}`,
     toastNeedHeroForItem: "Deploy at least 1 champion before equipping items",
-    toastSelectHeroForItem: "Select a board unit first, or drag an item onto a hex",
+    toastSelectHeroForItem: "Select a board unit first to equip items",
     toastClearedBoard: "Board cleared",
     toastSaveEmpty: "Board is empty — deploy champions before saving",
     toastSavedComp: (n) => `Saved comp "${n}"`,

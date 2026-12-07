@@ -109,12 +109,9 @@ export function useChampionFilters(collabChampSet: ReadonlySet<string>) {
       }
 
       if (q) {
-        const locChamp = getChampionText(champ, locale);
-        const matchName =
-          getAllChampionNames(champ).some((n) => n.toLowerCase().includes(q)) ||
-          locChamp.subtitle.toLowerCase().includes(q) ||
-          locChamp.role.toLowerCase().includes(q) ||
-          (locChamp.unlockCondition?.toLowerCase().includes(q) ?? false);
+        const matchName = getAllChampionNames(champ).some((n) =>
+          n.toLowerCase().includes(q),
+        );
         const matchTrait = effectiveTraits.some((tid) => {
           const trait = TRAIT_MAP.get(tid);
           return (
