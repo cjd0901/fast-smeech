@@ -147,7 +147,7 @@
     "name": "巨龙之爪",
     "category": "standard",
     "icon": "/tft-s19/items/da_dragonsclaw.png",
-    "effect": "获得6%最大生命值。每2秒，回复2.5%最大生命值。",
+    "effect": "获得9%最大生命值。每2秒，回复2.5%最大生命值。",
     "traitId": null,
     "craftable": true,
     "formula": [
@@ -251,7 +251,7 @@
     "name": "纳什之牙",
     "category": "standard",
     "icon": "/tft-s19/items/da_nashorstooth.png",
-    "effect": "每次普攻提供2额外法力值，如果暴击则提升至4/4/4额外法力值。",
+    "effect": "每次普攻提供2额外法力值，如果暴击则提升至4额外法力值。",
     "traitId": null,
     "craftable": true,
     "formula": [
@@ -329,7 +329,7 @@
     "name": "适应性头盔",
     "category": "standard",
     "icon": "/tft-s19/items/da_adaptivehelm.png",
-    "effect": "从所有来源中获得额外的15%法力值。携带者获得基于其角色定位的一个额外加成：\n\n坦克和战士：获得80护甲和魔法抗性。\n\n其它角色定位：获得10%物理加成和法术加成。",
+    "effect": "从所有来源中获得额外的15%法力值。携带者获得基于其角色定位的一个额外加成：\n\n坦克和战士：获得35护甲和魔法抗性。\n\n其它角色定位：获得10%物理加成和法术加成。",
     "traitId": null,
     "craftable": true,
     "formula": [
@@ -642,7 +642,7 @@
     "name": "天才纹章",
     "category": "emblem",
     "icon": "/tft-s19/items/da_prodigy19_emblem.png",
-    "effect": "携带者获得【天才】羁绊。\n\n施放技能时，每消耗10法力值，就会获得1%最大生命值。",
+    "effect": "携带者获得【天才】羁绊。\n\n施放技能时，每消耗15法力值，就会获得1%最大生命值。",
     "traitId": "DA_Prodigy19",
     "craftable": true,
     "formula": [
@@ -743,7 +743,7 @@
     "name": "主唱纹章",
     "category": "emblem",
     "icon": "/tft-s19/items/da_frontman19_emblem.png",
-    "effect": "携带者获得【主唱】羁绊。\n\n攻击造成携带者12%最大生命值的魔法伤害。",
+    "effect": "携带者获得【主唱】羁绊。\n\n每过5秒，携带者的下次攻击会造成相当于其12%最大生命值的魔法伤害。",
     "traitId": "DA_Frontman19",
     "craftable": true,
     "formula": [
@@ -779,7 +779,7 @@
     "name": "大亨之铠",
     "category": "artifact",
     "icon": "/tft-s19/items/da_artifact_mogulsmail.png",
-    "effect": "在承受伤害时提供1护甲、1魔抗和3生命值，这个效果至多叠加至35次。\n在满层时，提供【GOLD】1金币并且每11秒继续提供【GOLD】1金币。\n唯一 - 每位弈子仅可装备1件",
+    "effect": "在承受伤害时提供1护甲、1魔抗和3生命值，这个效果至多叠加至35次。\n\n在满层时，提供1金币并且每11秒继续提供1金币。\n\n唯一 - 每位弈子仅可装备1件",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -839,7 +839,7 @@
     "name": "金币收集者",
     "category": "artifact",
     "icon": "/tft-s19/items/da_artifact_goldcollector.png",
-    "effect": "攻击和技能会处决生命值低于最大生命值12%的目标。处决有33%几率掉落1金币。\n唯一 - 每个弈子仅可装备1件",
+    "effect": "攻击和技能会处决生命值低于最大生命值12%的目标。处决有25%几率掉落1金币。\n\n唯一 - 每个弈子仅可装备1件",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -849,7 +849,7 @@
     "name": "禁忌雕像",
     "category": "artifact",
     "icon": "/tft-s19/items/da_artifact_forbiddenidol.png",
-    "effect": "护盾效果会将其40%的护盾值转化为最大生命值作为替代。",
+    "effect": "护盾效果会将其50%的护盾值转化为最大生命值作为替代。",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -869,7 +869,7 @@
     "name": "枯萎珠宝",
     "category": "artifact",
     "icon": "/tft-s19/items/da_artifact_blightingjewel.png",
-    "effect": "造成魔法伤害时会将目标的魔法抗性削减3。如果目标的魔法抗性是0，则转而为携带者提供2法力值。\n\n持续伤害每0.5秒仅能在每个敌人身上触发1次该效果。",
+    "effect": "造成魔法伤害时会将目标的魔法抗性削减2。如果目标的魔法抗性是0，则转而为携带者提供2法力值。\n\n持续伤害每0.5秒仅能在每个敌人身上触发1次该效果。",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1019,7 +1019,7 @@
     "name": "投机者之刃",
     "category": "artifact",
     "icon": "/tft-s19/items/da_artifact_gamblersblade.png",
-    "effect": "获得1%x你金币存款的额外攻击速度（在30金币时达到最大值）。\n每次攻击有6%几率掉落1金币。\n唯一 - 每位英雄仅可装备1件",
+    "effect": "获得1%x你金币存款的额外攻击速度（在30金币时达到最大值）。\n\n每次攻击有6%几率掉落1金币。\n\n唯一 - 每位英雄仅可装备1件",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1029,7 +1029,7 @@
     "name": "顽强不屈",
     "category": "artifact",
     "icon": "/tft-s19/items/da_artifact_theindomitable.png",
-    "effect": "携带者的移动速度大幅降低。\n\n获得15%最大生命值、不可阻挡效果，并将当前目标拉到近战距离。",
+    "effect": "携带者的移动速度大幅降低。\n\n获得15%最大生命值、不可阻挡效果，并将当前目标拉到近战距离。\n\n唯一 - 每个弈子仅可装备1件",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1039,7 +1039,7 @@
     "name": "巫妖之祸",
     "category": "artifact",
     "icon": "/tft-s19/items/da_artifact_lichbane.png",
-    "effect": "携带者在每次技能施放后的第一次攻击造成200/300/400/500/600额外魔法伤害。\n这个伤害基于阶段数提升。",
+    "effect": "携带者在每次技能施放后的第一次攻击造成175/175/275/375/475/575/575/575额外魔法伤害。\n\n这个伤害基于阶段数提升。",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1249,7 +1249,7 @@
     "name": "光明版纳什之牙",
     "category": "radiant",
     "icon": "/tft-s19/items/da_nashorstoothradiant.png",
-    "effect": "每次普攻提供4额外法力值，如果暴击则提升至6/6/6额外法力值。",
+    "effect": "每次普攻提供4额外法力值，如果暴击则提升至6额外法力值。",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1309,7 +1309,7 @@
     "name": "光明版适应性头盔",
     "category": "radiant",
     "icon": "/tft-s19/items/da_adaptivehelm_radiant.png",
-    "effect": "从所有来源中获得额外的30%法力值。携带者获得基于其角色定位的一个额外加成：\n\n坦克和战士：获得80护甲和魔法抗性。\n\n其它角色定位：获得35%物理加成和法术加成。",
+    "effect": "从所有来源中获得额外的30%法力值。携带者获得基于其角色定位的一个额外加成：\n\n坦克和战士：获得85护甲和魔法抗性。\n\n其它角色定位：获得35%物理加成和法术加成。",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1456,7 +1456,7 @@
   },
   {
     "id": "93744",
-    "name": "棱彩版冕卫",
+    "name": "光明版冕卫",
     "category": "radiant",
     "icon": "/tft-s19/items/da_crownguardradiant.png",
     "effect": "战斗开始时：获得持续8秒的相当于30%最大生命值的护盾值。\n\n携带者获得的所有治疗量和护盾值提升50%。",
@@ -1469,7 +1469,7 @@
     "name": "暴风大剑",
     "category": "component",
     "icon": "/tft-s19/items/da_component_bfsword.png",
-    "effect": "+10%物理加成",
+    "effect": "物理加成 +10%物理加成",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1479,7 +1479,7 @@
     "name": "反曲之弓",
     "category": "component",
     "icon": "/tft-s19/items/da_component_recurvebow.png",
-    "effect": "+10%攻击速度",
+    "effect": "攻击速度+10%攻击速度",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1489,7 +1489,7 @@
     "name": "负极斗篷",
     "category": "component",
     "icon": "/tft-s19/items/da_component_negatroncloak.png",
-    "effect": "+20魔抗",
+    "effect": "魔抗 +20魔抗",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1519,7 +1519,7 @@
     "name": "巨人腰带",
     "category": "component",
     "icon": "/tft-s19/items/da_component_giantsbelt.png",
-    "effect": "+150生命值",
+    "effect": "生命值 +150生命值",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1529,7 +1529,7 @@
     "name": "女神之泪",
     "category": "component",
     "icon": "/tft-s19/items/da_component_tearofthegoddess.png",
-    "effect": "+1法力回复",
+    "effect": "法力回复 +1法力回复",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1539,7 +1539,7 @@
     "name": "拳套",
     "category": "component",
     "icon": "/tft-s19/items/da_component_sparringgloves.png",
-    "effect": "+20%暴击几率",
+    "effect": "暴击几率+20%暴击几率",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1549,7 +1549,7 @@
     "name": "锁子甲",
     "category": "component",
     "icon": "/tft-s19/items/da_component_chainvest.png",
-    "effect": "+20护甲",
+    "effect": "护甲 +20护甲",
     "traitId": null,
     "craftable": false,
     "formula": []
@@ -1559,7 +1559,7 @@
     "name": "无用大棒",
     "category": "component",
     "icon": "/tft-s19/items/da_component_needlesslylargerod.png",
-    "effect": "+10%法术加成",
+    "effect": "法术加成 +10%法术加成",
     "traitId": null,
     "craftable": false,
     "formula": []

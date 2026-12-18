@@ -12,7 +12,7 @@
       "subtitle": "K/DA",
       "role": "Attack Assassin",
       "skillName": "Sk8er Gurl",
-      "skillDesc": "Skateboard through the longest line of unpainted enemies, dealing physical damage to enemies hit and spray-painting them and any hexes along the path. Enemies covered in paint or standing in painted hexes are 10% Vulnerable.\n\nAfter every 3rd cast, ignite the paint, dealing physical damage to all enemies who are painted or are standing in a painted hex.\n\nVulnerable: Increase Damage Taken",
+      "skillDesc": "Skateboard through the longest line of unpainted enemies, dealing physical damage to enemies hit and spray-painting them and any hexes along the path. Enemies covered in paint or standing in painted hexes are 8% Vulnerable.\n\nAfter every 3rd cast, ignite the paint, dealing physical damage to all enemies who are painted or are standing in a painted hex.\n\nVulnerable: Increase Damage Taken",
       "unlockCondition": "12 unique star levels of K/DA without True Damage Akali unlocked."
     },
     "100574": {
@@ -20,7 +20,7 @@
       "subtitle": "True Damage",
       "role": "Magic Fighter",
       "skillName": "Killin' Like Domino",
-      "skillDesc": "B-Side Passive: After every 4 takedowns, gain 1/10/10 Player Health. (/4)\n\nActive: Rapidly slash through the current target, dealing magic damage, increased by 50% against Tanks. While casting, gain 25% Durability and become untargetable by attacks. \n\nAfterwards, blink over the target and throw a bomb that deals magic damage split amongst all enemies within 2/8/8 hexes.",
+      "skillDesc": "B-Side Passive: After every 4 takedowns, gain 1/10/10 Player Health. (/4)\n\nActive: Rapidly slash through the current target, dealing magic damage, increased by 50% against Tanks. While casting, gain 30% Durability and become untargetable by attacks. \n\nAfterwards, blink over the target and throw a bomb that deals magic damage split amongst all enemies within 2/8/8 hexes.",
       "unlockCondition": "Earn 320 True Damage Bling without K/DA Akali unlocked."
     },
     "100575": {
@@ -96,7 +96,7 @@
       "subtitle": "",
       "role": "Magic Tank",
       "skillName": "Percussive Slam",
-      "skillDesc": "Gain Shield for 4 seconds. Then slam the ground, dealing magic damage to adjacent enemies and Stunning them for 1.5 seconds."
+      "skillDesc": "Gain Shield for 4 seconds. Then slam the ground, dealing magic damage to adjacent enemies and Stunning them for 1 seconds."
     },
     "100585": {
       "name": "Briar",
@@ -131,7 +131,7 @@
       "subtitle": "",
       "role": "Magic Tank",
       "skillName": "Turn Back Time",
-      "skillDesc": "Passive: Rewind 30% of damage taken over 4 seconds.\n\nActive: Instantly heal all damage being rewinded + Health. Then whack the current target for magic damage."
+      "skillDesc": "Passive: Rewind 35% of damage taken over 4 seconds.\n\nActive: Instantly heal all damage being rewinded + Health. Then whack the current target for magic damage."
     },
     "100590": {
       "name": "Elise",
@@ -145,7 +145,7 @@
       "subtitle": "",
       "role": "Magic Fighter",
       "skillName": "Villainous",
-      "skillDesc": "Passive: At combat start, teleport behind the current target, then become enshrouded for 15 seconds. While enshrouded, become untargetable to attacks and gain 0.5 Durability if at least 3 other allies are alive.\n\nActive: Deal magic damage to the current target and magic damage to other enemies in a semicircle. Ignore 0.4 of enemy Magic Resist.",
+      "skillDesc": "Passive: At combat start, teleport behind the current target, then become enshrouded for 15 seconds. While enshrouded, become untargetable to attacks and gain 0.5 Durability if at least 3 other allies are alive.\n\nActive: Deal magic damage to the current target and magic damage to other enemies in a semicircle. Ignore 0.35 of enemy Magic Resist.",
       "unlockCondition": "3 unique K/DA or Renegade champions."
     },
     "100592": {
@@ -203,7 +203,7 @@
       "subtitle": "",
       "role": "Magic Tank",
       "skillName": "Smash-Hit Royalties",
-      "skillDesc": "Active: Heal and deal magic damage in a 2 hex line.\n\nQuest: On cast during player combat, Illaoi gains 2 Fame + 1 more for every 10g you have, up to 70g. At 185 Fame, Illaoi goes Platinum, gaining 15% Durability and dropping 1 gold on cast instead. \n\n(Current Fame: /185)Illaoi has gone Platinum! (Gold Generated: )"
+      "skillDesc": "Active: Heal and deal magic damage in a 2 hex line.\n\nQuest: On cast during player combat, Illaoi gains 3 Fame + 1 more for every 10g you have, up to 70g. At 175 Fame, Illaoi goes Platinum, gaining 15% Durability and dropping 1 gold on cast instead. \n\n(Current Fame: /175)Illaoi has gone Platinum! (Gold Generated: )"
     },
     "100600": {
       "name": "Janna",
@@ -487,7 +487,7 @@
       "subtitle": "",
       "role": "Magic Tank",
       "skillName": "Dragon Force",
-      "skillDesc": "Passive: At 70%/95%/70% Health, transform into Dragon Form. While transformed, gain 250/450/3000 max Health, 150%/250%/150% Attack Speed, and every 3rd attacks deals bonus magic damage in a 1 hex area.\n\nActive: Gain Shield for 4 seconds."
+      "skillDesc": "Passive: At 70%/95%/70% Health, transform into Dragon Form. While transformed, gain 250/450/2000 max Health, 150%/250%/150% Attack Speed, and every 3rd attacks deals bonus magic damage in a 1 hex area.\n\nActive: Gain Shield for 4 seconds."
     },
     "100639": {
       "name": "Smeech",
@@ -638,7 +638,7 @@
       "subtitle": "",
       "role": "Attack Fighter",
       "skillName": "Two Sides",
-      "skillDesc": "Passive: This ability scales Attack Damage or Ability Power, whichever is higher. Attacks deal physical damage.\n\nActive: Rapidly strike the target and up to 2 nearby enemies 10/30/30 times, each dealing physical damage. After the assault, unleash a massive slash that deals physical damage to target.\n\nHeartsteel Upgrade: Casts strike 2 more times and ignore 0.250.25 of Armor."
+      "skillDesc": "Passive: This ability scales Attack Damage or Ability Power, whichever is higher. Attacks deal physical damage.\n\nActive: Rapidly strike the target and up to 2 nearby enemies 10/30/30 times, each dealing physical damage. After the assault, unleash a massive slash that deals physical damage to target.\n\nHeartsteel Upgrade: Casts strike 2 more times and ignore 0.30.3 of Armor."
     },
     "100659": {
       "name": "Yorick",
@@ -659,7 +659,7 @@
       "subtitle": "",
       "role": "Magic Caster",
       "skillName": "Girl, Put Your Records On (Your Head)",
-      "skillDesc": "Throw a spinning disc that deals magic damage and stacks on the target's head, reducing their Magic Resist by 1 every second. \n\nWhen they have discs, the stack topples over, dealing 0.4 of the stacked discs' total damage to the target and another 0.4 split among 4 nearby enemies.\n\nIf an enemy dies with a disc, it passes to another enemy."
+      "skillDesc": "Throw a spinning disc that deals magic damage and stacks on the target's head, reducing their Magic Resist by 1 every second. \n\nWhen they have discs, the stack topples over, dealing 0.45 of the stacked discs' total damage to the target and another 0.45 split among 4 nearby enemies.\n\nIf an enemy dies with a disc, it passes to another enemy."
     },
     "100662": {
       "name": "Zac",
@@ -674,7 +674,7 @@
       "subtitle": "",
       "role": "Attack Caster",
       "skillName": "Lasers After Midnight",
-      "skillDesc": "Quickly dash around the arena, aiming 6 lasers at the current target. Lasers fire in rapid succession, each dealing physical damage to enemies hit and ignoring 0.4 of their Armor."
+      "skillDesc": "Quickly dash around the arena, aiming 6 lasers at the current target. Lasers fire in rapid succession, each dealing physical damage to enemies hit and ignoring 0.35 of their Armor."
     },
     "100664": {
       "name": "Ziggs",
@@ -722,7 +722,7 @@
     },
     "DA_Garen19_UniqueTrait": {
       "name": "Synthwave",
-      "description": "At 0.35 Health, gain Shield for 6 seconds equal to 0.5 of Healing and Shielding received this combat.\nShield Gained Last Combat:"
+      "description": "At 0.35 Health, gain Shield for 4 seconds equal to 0.4 of Healing and Shielding received this combat.\nShield Gained Last Combat:"
     },
     "DA_GlitterBomb19": {
       "name": "Hyperpop",
@@ -774,7 +774,7 @@
     },
     "DA_Nunu19_UniqueTrait": {
       "name": "Disco",
-      "description": "Your team heals for 1% max Health per second. \n\nEnter Disco Fever after casting 6 times, granting your team 125% Attack Speed."
+      "description": "Your team heals for 1% max Health per second. \n\nEnter Disco Fever after casting 5 times, granting your team 125% Attack Speed."
     },
     "DA_OceanSong19": {
       "name": "Beach Pop",
@@ -896,7 +896,7 @@
     },
     "93687": {
       "name": "Radiant Adaptive Helm",
-      "effect": "Gain an additional 30% Mana from all sources. The wearer gains an additional bonus based on their Role:\n\nTanks and Fighters: Gain 80 Armor and Magic Resistance.\n\nOther Roles: Gain 35% Attack Damage and Ability Power."
+      "effect": "Gain an additional 30% Mana from all sources. The wearer gains an additional bonus based on their Role:\n\nTanks and Fighters: Gain 85 Armor and Magic Resistance.\n\nOther Roles: Gain 35% Attack Damage and Ability Power."
     },
     "93688": {
       "name": "Archangel's Staff",
@@ -916,7 +916,7 @@
     },
     "93692": {
       "name": "Blighting Jewel",
-      "effect": "Dealing magic damage reduces the target’s Magic Resist by 3. If their Magic Resist is 0, grant the holder 2 Mana instead. \n\nDamage over time effects can only trigger on each enemy once every 0.5 seconds."
+      "effect": "Dealing magic damage reduces the target’s Magic Resist by 2. If their Magic Resist is 0, grant the holder 2 Mana instead. \n\nDamage over time effects can only trigger on each enemy once every 0.5 seconds."
     },
     "93693": {
       "name": "Cappa Juice",
@@ -940,7 +940,7 @@
     },
     "93698": {
       "name": "Forbidden Idol",
-      "effect": "Shields have 40% of their value converted to max Health instead."
+      "effect": "Shields have 50% of their value converted to max Health instead."
     },
     "93699": {
       "name": "Gambler's Blade",
@@ -948,7 +948,7 @@
     },
     "93700": {
       "name": "Gold Collector",
-      "effect": "Attacks and Abilities execute enemies below 12% of their maximum Health. Executions on champions have a 33% chance to drop 1 gold.\n\nGold collected: \n\nUnique - only 1 per champion"
+      "effect": "Attacks and Abilities execute enemies below 12% of their maximum Health. Executions on champions have a 25% chance to drop 1 gold.\n\nGold collected: \n\nUnique - only 1 per champion"
     },
     "93701": {
       "name": "Hellfire Hatchet",
@@ -1016,7 +1016,7 @@
     },
     "93717": {
       "name": "The Indomitable",
-      "effect": "The holder's Move Speed is drastically reduced.\n\nGain 15% max Health, become unstoppable, and pull the current target into melee range."
+      "effect": "The holder's Move Speed is drastically reduced.\n\nGain 15% max Health, become unstoppable, and pull the current target into melee range.\n\nUnique - only 1 per champion"
     },
     "93718": {
       "name": "Titanic Hydra",
@@ -1103,7 +1103,7 @@
       "effect": "Combat start: Gain a 20% max Health Shield for 8 seconds.\n\nAll healing and shielding applied to the holder is increased by 25%."
     },
     "93744": {
-      "name": "Prismatic Crownguard",
+      "name": "Radiant Crownguard",
       "effect": "Combat start: Gain a 30% max Health Shield for 8 seconds.\n\nAll healing and shielding applied to the holder is increased by 50%."
     },
     "93745": {
@@ -1116,7 +1116,7 @@
     },
     "93747": {
       "name": "Dragon's Claw",
-      "effect": "Gain 6% max Health. Every 2 seconds, heal 3% max Health."
+      "effect": "Gain 9% max Health. Every 2 seconds, heal 3% max Health."
     },
     "93748": {
       "name": "Radiant Dragon's Claw",
@@ -1432,7 +1432,7 @@
     },
     "93848": {
       "name": "Prodigy Emblem",
-      "effect": "The holder gains the Prodigy trait.\n\nOn cast, gain 1% max Health for every 10 Mana spent."
+      "effect": "The holder gains the Prodigy trait.\n\nOn cast, gain 1% max Health for every 15 Mana spent."
     },
     "93849": {
       "name": "Renegade Emblem",
